@@ -1,0 +1,18 @@
+{
+  "ram": 96,
+  "flash": 64,
+  "page": 16,
+  "regs": {
+    "format": 1,
+    "scale": 1,
+    "counter": 0,
+    "saturated": 0,
+    "window": 1
+  },
+  "clear": [
+    "saturated"
+  ],
+  "sector": 32,
+  "storageType": "nor",
+  "retainRamBytes": 0
+}

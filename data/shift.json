@@ -1,0 +1,98 @@
+{
+  "events": [
+    {
+      "at": 8,
+      "device": "kernel",
+      "fields": {
+        "format": 1,
+        "counter": 65
+      }
+    },
+    {
+      "at": 17,
+      "device": "ref",
+      "fields": {
+        "start": 13,
+        "end": 17,
+        "range": [
+          0.21,
+          0.28
+        ]
+      }
+    },
+    {
+      "at": 23,
+      "device": "kernel",
+      "fields": {
+        "format": 1,
+        "counter": 2047,
+        "saturated": 1
+      }
+    },
+    {
+      "at": 27,
+      "device": "kernel",
+      "fields": {
+        "requestedFormat": 2,
+        "actualFormat": 1
+      }
+    },
+    {
+      "at": 34,
+      "device": "kernel",
+      "fields": {
+        "format": 2,
+        "counter": 39
+      }
+    },
+    {
+      "at": 40,
+      "device": "ref",
+      "fields": {
+        "start": 21,
+        "end": 39,
+        "range": [
+          4.7,
+          5.1
+        ]
+      }
+    },
+    {
+      "at": 48,
+      "device": "kernel",
+      "fields": {
+        "format": 2,
+        "counter": 49
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "record",
+      "at": 14,
+      "window": [
+        13,
+        39
+      ],
+      "minQuantum": 0.01
+    },
+    {
+      "id": "compare",
+      "at": 19,
+      "window": [
+        21,
+        39
+      ],
+      "acceptLower": true
+    },
+    {
+      "id": "take",
+      "at": 42,
+      "window": [
+        13,
+        39
+      ],
+      "acceptCoarse": true
+    }
+  ]
+}

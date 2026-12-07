@@ -1,0 +1,45 @@
+{
+  "input": {
+    "fractionBits": 6,
+    "signed": true
+  },
+  "accumulator": {
+    "bits": 12,
+    "saturating": true
+  },
+  "modes": {
+    "1": {
+      "fractionBits": 8,
+      "max": 2047,
+      "quantum": 0.00390625
+    },
+    "2": {
+      "fractionBits": 3,
+      "max": 2047,
+      "quantum": 0.125
+    }
+  },
+  "rounding": "ties-even",
+  "intervalUs": [
+    95,
+    105
+  ],
+  "references": [
+    [
+      17,
+      21,
+      0.21,
+      0.28
+    ],
+    [
+      21,
+      39,
+      4.7,
+      5.1
+    ]
+  ],
+  "quality": {
+    "coarsePermitted": true,
+    "lowerBoundPermitted": true
+  }
+}
