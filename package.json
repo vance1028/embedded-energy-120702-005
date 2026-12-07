@@ -8,6 +8,11 @@
   "type": "module",
   "scripts": {
     "board": "node bench/board.mjs",
+    "meter": "node bin/meter.mjs",
+    "serve": "node bin/meter.mjs serve",
+    "run": "node bin/meter.mjs run",
+    "generate": "node scripts/generate-datasets.mjs",
+    "demo": "node scripts/e2e.mjs",
     "test": "node --test"
   }
 }

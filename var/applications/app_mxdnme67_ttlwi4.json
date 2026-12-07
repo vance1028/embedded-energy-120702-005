@@ -1,0 +1,22 @@
+{
+  "applicationId": "app_mxdnme67_ttlwi4",
+  "schema": "meter-application/1",
+  "requestId": "take",
+  "source": "shift.json#requests",
+  "at": 42,
+  "window": [
+    13,
+    39
+  ],
+  "minQuantum": null,
+  "acceptLower": false,
+  "acceptCoarse": true,
+  "policyRequested": null,
+  "policyResolved": "coarse-total",
+  "dataDir": "/workspace/data",
+  "basedOnReportId": null,
+  "status": "accepted",
+  "createdAt": "2026-12-07T19:19:23.455Z",
+  "reportId": "rpt_mxdnme6j_24d9dr",
+  "reportStatus": "accepted-degraded"
+}

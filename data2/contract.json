@@ -1,0 +1,55 @@
+{
+  "input": {
+    "fractionBits": 4,
+    "signed": true
+  },
+  "accumulator": {
+    "bits": 12,
+    "saturating": true,
+    "kind": "saturating"
+  },
+  "modes": {
+    "1": {
+      "name": "narrow-fine",
+      "fractionBits": 6,
+      "max": 2047,
+      "quantum": 0.015625
+    },
+    "2": {
+      "name": "wide-coarse",
+      "fractionBits": 2,
+      "max": 2047,
+      "quantum": 0.25
+    }
+  },
+  "rounding": "ties-even",
+  "intervalUs": [
+    80,
+    120
+  ],
+  "waveform": {
+    "source": "ram",
+    "offset": 0,
+    "encoding": "u16le",
+    "count": 64,
+    "primaryChannel": "usage"
+  },
+  "references": [
+    [
+      10,
+      25,
+      0.3,
+      0.55
+    ],
+    [
+      39,
+      55,
+      5.5,
+      8.5
+    ]
+  ],
+  "quality": {
+    "coarsePermitted": true,
+    "lowerBoundPermitted": true
+  }
+}

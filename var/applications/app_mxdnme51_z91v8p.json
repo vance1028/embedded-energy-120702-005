@@ -1,0 +1,22 @@
+{
+  "applicationId": "app_mxdnme51_z91v8p",
+  "schema": "meter-application/1",
+  "requestId": "compare",
+  "source": "shift.json#requests",
+  "at": 19,
+  "window": [
+    21,
+    39
+  ],
+  "minQuantum": null,
+  "acceptLower": true,
+  "acceptCoarse": false,
+  "policyRequested": null,
+  "policyResolved": "comparison",
+  "dataDir": "/workspace/data",
+  "basedOnReportId": null,
+  "status": "accepted",
+  "createdAt": "2026-12-07T19:19:23.413Z",
+  "reportId": "rpt_mxdnme5q_dfwdzd",
+  "reportStatus": "accepted"
+}

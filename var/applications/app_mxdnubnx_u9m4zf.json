@@ -1,0 +1,22 @@
+{
+  "applicationId": "app_mxdnubnx_u9m4zf",
+  "schema": "meter-application/1",
+  "requestId": "compare",
+  "source": "shift.json#requests",
+  "at": 60,
+  "window": [
+    10,
+    55
+  ],
+  "minQuantum": null,
+  "acceptLower": true,
+  "acceptCoarse": false,
+  "policyRequested": null,
+  "policyResolved": "comparison",
+  "dataDir": "/workspace/data2",
+  "basedOnReportId": null,
+  "status": "accepted",
+  "createdAt": "2026-12-07T19:25:33.453Z",
+  "reportId": "rpt_mxdnubop_17h3bg",
+  "reportStatus": "accepted-degraded"
+}

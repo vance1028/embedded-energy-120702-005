@@ -1,0 +1,22 @@
+{
+  "applicationId": "app_mxdnmfvc_0d4ef9",
+  "schema": "meter-application/1",
+  "requestId": "fine-lower",
+  "source": "shift.json#requests",
+  "at": 58,
+  "window": [
+    10,
+    55
+  ],
+  "minQuantum": 0.02,
+  "acceptLower": true,
+  "acceptCoarse": false,
+  "policyRequested": null,
+  "policyResolved": "auto-fine",
+  "dataDir": "/workspace/data2",
+  "basedOnReportId": null,
+  "status": "accepted",
+  "createdAt": "2026-12-07T19:19:25.656Z",
+  "reportId": "rpt_mxdnmfvq_rpb11d",
+  "reportStatus": "accepted-degraded"
+}

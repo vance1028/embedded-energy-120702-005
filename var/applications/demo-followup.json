@@ -1,0 +1,22 @@
+{
+  "applicationId": "demo-followup",
+  "schema": "meter-application/1",
+  "requestId": "demo-followup",
+  "source": "follow-up-application",
+  "at": null,
+  "window": [
+    39,
+    55
+  ],
+  "minQuantum": null,
+  "acceptLower": false,
+  "acceptCoarse": false,
+  "policyRequested": "coarse-total",
+  "policyResolved": "coarse-total",
+  "dataDir": "/workspace/data2",
+  "basedOnReportId": "rpt_mxdnudg1_nt0m2e",
+  "status": "accepted",
+  "createdAt": "2026-12-07T19:25:35.800Z",
+  "reportId": "rpt_mxdnudhc_0y11mp",
+  "reportStatus": "accepted-degraded"
+}

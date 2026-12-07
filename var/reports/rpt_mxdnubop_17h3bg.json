@@ -1,0 +1,4825 @@
+{
+  "schema": "meter-report/1",
+  "reportId": "rpt_mxdnubop_17h3bg",
+  "kind": "range-comparison-report",
+  "createdAt": "2026-12-07T19:25:33.481Z",
+  "dataDir": "/workspace/data2",
+  "application": {
+    "applicationId": "app_mxdnubnx_u9m4zf",
+    "requestId": "compare",
+    "source": "shift.json#requests",
+    "fieldAt": 60,
+    "window": [
+      10,
+      55
+    ],
+    "minQuantum": null,
+    "acceptLower": true,
+    "acceptCoarse": false
+  },
+  "policyResolved": "comparison",
+  "configId": "cfg_a8c884b1d5735cec",
+  "signedConfig": {
+    "schema": "signed-config/1",
+    "configId": "cfg_a8c884b1d5735cec",
+    "signedAt": "2026-12-07T19:25:33.229Z",
+    "contract": {
+      "accumulator": {
+        "bits": 12,
+        "kind": "saturating",
+        "saturating": true
+      },
+      "input": {
+        "fractionBits": 4,
+        "signed": true
+      },
+      "intervalUs": [
+        80,
+        120
+      ],
+      "modes": {
+        "1": {
+          "fractionBits": 6,
+          "max": 2047,
+          "name": "narrow-fine",
+          "quantum": 0.015625
+        },
+        "2": {
+          "fractionBits": 2,
+          "max": 2047,
+          "name": "wide-coarse",
+          "quantum": 0.25
+        }
+      },
+      "quality": {
+        "coarsePermitted": true,
+        "lowerBoundPermitted": true
+      },
+      "references": [
+        [
+          10,
+          25,
+          0.3,
+          0.55
+        ],
+        [
+          39,
+          55,
+          5.5,
+          8.5
+        ]
+      ],
+      "rounding": "ties-even",
+      "waveform": {
+        "count": 64,
+        "encoding": "u16le",
+        "offset": 0,
+        "primaryChannel": "usage",
+        "source": "ram"
+      }
+    },
+    "canonicalSha256": "a8c884b1d5735cec9106604eac19af03440b69c4d37d412224a79d3b7a2e3995",
+    "algorithm": "Ed25519",
+    "signature": "XlaR8RUHchGiXTfjbHh22fqTPfsYxqPeqCzT+r/ZWVrYsgxuGqiDTSg4DwknTHO99jGy9rDRcSPycQX8PPQvAQ==",
+    "signerPublicKey": "MCowBQYDK2VwAyEAXvsnXekmj92D+mX22lRpOrNcOW25q2hRAVN1eXItJmA="
+  },
+  "waveform": {
+    "source": "board-ram-readback-after-stage",
+    "sha256": "3f09843e4aa2e717cd2ca51a7123e5cfefa2b83f8385266f56c47df6272a4451",
+    "channels": [
+      "usage",
+      "charge"
+    ],
+    "sampleCount": 64,
+    "ramCrossCheck": {
+      "op": "stageU16Channel",
+      "offset": 0,
+      "bytes": 128,
+      "written": 128,
+      "readbackSha": "fc6fe3e2e8057d1916cfa1f4d7e72518",
+      "match": true,
+      "boot": 1,
+      "tick": 180
+    }
+  },
+  "board": {
+    "endpoint": "127.0.0.1:37521",
+    "boot": 1,
+    "tick": 360,
+    "inspect": {
+      "id": 682,
+      "boot": 1,
+      "tick": 360,
+      "ok": true,
+      "powered": true,
+      "ram": 256,
+      "flash": 128,
+      "wear": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    "activations": [
+      {
+        "activationId": "act_mxdnubo3_wkje9z",
+        "kind": "mode-enable",
+        "modeId": "1",
+        "fractionBits": 6,
+        "quantum": 0.015625,
+        "register": "format",
+        "requested": 1,
+        "writeAck": 1,
+        "actualReadback": 1,
+        "readbackBoot": 1,
+        "readbackTick": 180,
+        "verified": true,
+        "effective": true,
+        "note": "purpose=fine-comparison window=[10,55]",
+        "at": "2026-12-07T19:25:33.459Z",
+        "purpose": "fine-comparison"
+      },
+      {
+        "activationId": "act_mxdnubof_c2tgfd",
+        "kind": "mode-enable",
+        "modeId": "2",
+        "fractionBits": 2,
+        "quantum": 0.25,
+        "register": "format",
+        "requested": 2,
+        "writeAck": 2,
+        "actualReadback": 2,
+        "readbackBoot": 1,
+        "readbackTick": 270,
+        "verified": true,
+        "effective": true,
+        "note": "purpose=wide-comparison window=[10,55]",
+        "at": "2026-12-07T19:25:33.471Z",
+        "purpose": "wide-comparison"
+      }
+    ],
+    "boundaries": [
+      {
+        "slotId": "slot_mxdnubo3_nrkbbm",
+        "counter": 32,
+        "boot": 1,
+        "tick": 180,
+        "latches": {
+          "saturated": 0
+        },
+        "at": "2026-12-07T19:25:33.461Z",
+        "saturated": false
+      },
+      {
+        "slotId": "slot_mxdnubo6_dlc7pt",
+        "counter": 2047,
+        "boot": 1,
+        "tick": 195,
+        "latches": {
+          "saturated": 1
+        },
+        "at": "2026-12-07T19:25:33.463Z",
+        "saturated": true
+      },
+      {
+        "slotId": "slot_mxdnubo7_b69q45",
+        "counter": 456,
+        "boot": 1,
+        "tick": 209,
+        "latches": {
+          "saturated": 0
+        },
+        "at": "2026-12-07T19:25:33.465Z",
+        "saturated": false
+      },
+      {
+        "slotId": "slot_mxdnubo9_bh12u3",
+        "counter": 216,
+        "boot": 1,
+        "tick": 225,
+        "latches": {
+          "saturated": 0
+        },
+        "at": "2026-12-07T19:25:33.468Z",
+        "saturated": false
+      },
+      {
+        "slotId": "slot_mxdnuboc_bl354m",
+        "counter": 2047,
+        "boot": 1,
+        "tick": 240,
+        "latches": {
+          "saturated": 1
+        },
+        "at": "2026-12-07T19:25:33.470Z",
+        "saturated": true
+      },
+      {
+        "slotId": "slot_mxdnuboe_7a7b3v",
+        "counter": 152,
+        "boot": 1,
+        "tick": 254,
+        "latches": {
+          "saturated": 0
+        },
+        "at": "2026-12-07T19:25:33.471Z",
+        "saturated": false
+      }
+    ],
+    "continuityAnchors": [
+      {
+        "kind": "saturation-lower-anchor",
+        "slotId": "slot_mxdnubo6_dlc7pt",
+        "activationId": "act_mxdnubo3_wkje9z",
+        "seqAtBoundary": 30,
+        "ackedThroughSeq": 38,
+        "counter": 2047,
+        "lowerPhysical": 31.984375,
+        "latch": "saturated=1（板端读后清零）",
+        "board": {
+          "counter": 2047,
+          "saturated": true,
+          "boot": 1,
+          "tick": 195,
+          "at": "2026-12-07T19:25:33.463Z"
+        },
+        "rule": "饱和槽不可继续累加；在该真实读回边界封账，后续样点进入新 arm 的接续槽，连续总量用物理区间相加，不得把饱和前后原始计数直接相减"
+      },
+      {
+        "kind": "saturation-lower-anchor",
+        "slotId": "slot_mxdnuboc_bl354m",
+        "activationId": "act_mxdnubo3_wkje9z",
+        "seqAtBoundary": 29,
+        "ackedThroughSeq": 38,
+        "counter": 2047,
+        "lowerPhysical": 31.984375,
+        "latch": "saturated=1（板端读后清零）",
+        "board": {
+          "counter": 2047,
+          "saturated": true,
+          "boot": 1,
+          "tick": 240,
+          "at": "2026-12-07T19:25:33.470Z"
+        },
+        "rule": "饱和槽不可继续累加；在该真实读回边界封账，后续样点进入新 arm 的接续槽，连续总量用物理区间相加，不得把饱和前后原始计数直接相减"
+      }
+    ],
+    "trace": [
+      {
+        "at": "2026-12-07T19:25:33.232Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": []
+      },
+      {
+        "at": "2026-12-07T19:25:33.233Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "enableMode",
+        "activationId": "act_mxdnubhs_22yq02",
+        "kind": "mode-enable",
+        "modeId": "1",
+        "fractionBits": 6,
+        "quantum": 0.015625,
+        "register": "format",
+        "requested": 1,
+        "writeAck": 1,
+        "actualReadback": 1,
+        "readbackBoot": 1,
+        "readbackTick": 0,
+        "verified": true,
+        "effective": true,
+        "note": "board RAM episode"
+      },
+      {
+        "at": "2026-12-07T19:25:33.233Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubht_erikji",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 0
+      },
+      {
+        "at": "2026-12-07T19:25:33.240Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubht_erikji",
+        "counter": 2047,
+        "latches": {
+          "saturated": 1
+        },
+        "saturated": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.241Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": []
+      },
+      {
+        "at": "2026-12-07T19:25:33.269Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      },
+      {
+        "at": "2026-12-07T19:25:33.270Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "persistReceipt",
+        "offset": 96,
+        "verified": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.297Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "stageU16Channel",
+        "offset": 0,
+        "bytes": 128,
+        "written": 128,
+        "readbackSha": "fc6fe3e2e8057d1916cfa1f4d7e72518",
+        "match": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.328Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "enableMode",
+        "activationId": "act_mxdnubkg_ms5gyx",
+        "kind": "mode-enable",
+        "modeId": "1",
+        "fractionBits": 6,
+        "quantum": 0.015625,
+        "register": "format",
+        "requested": 1,
+        "writeAck": 1,
+        "actualReadback": 1,
+        "readbackBoot": 1,
+        "readbackTick": 0,
+        "verified": true,
+        "effective": true,
+        "note": "purpose=fine-low window=[10,55]"
+      },
+      {
+        "at": "2026-12-07T19:25:33.329Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubkg_edi0mr",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 10
+      },
+      {
+        "at": "2026-12-07T19:25:33.331Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubkg_edi0mr",
+        "counter": 32,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.331Z",
+        "boot": 1,
+        "tick": 15,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubkj_mal38e",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 25
+      },
+      {
+        "at": "2026-12-07T19:25:33.333Z",
+        "boot": 1,
+        "tick": 15,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubkj_mal38e",
+        "counter": 2047,
+        "latches": {
+          "saturated": 1
+        },
+        "saturated": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.333Z",
+        "boot": 1,
+        "tick": 29,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubkl_5um381",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 39
+      },
+      {
+        "at": "2026-12-07T19:25:33.334Z",
+        "boot": 1,
+        "tick": 29,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubkl_5um381",
+        "counter": 456,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.335Z",
+        "boot": 1,
+        "tick": 45,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubkn_pok7gi",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 10
+      },
+      {
+        "at": "2026-12-07T19:25:33.336Z",
+        "boot": 1,
+        "tick": 45,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubkn_pok7gi",
+        "counter": 216,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.336Z",
+        "boot": 1,
+        "tick": 60,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubko_nfnsg4",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 25
+      },
+      {
+        "at": "2026-12-07T19:25:33.337Z",
+        "boot": 1,
+        "tick": 60,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubko_nfnsg4",
+        "counter": 2047,
+        "latches": {
+          "saturated": 1
+        },
+        "saturated": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.338Z",
+        "boot": 1,
+        "tick": 74,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubkp_jzvz05",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 39
+      },
+      {
+        "at": "2026-12-07T19:25:33.339Z",
+        "boot": 1,
+        "tick": 74,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubkp_jzvz05",
+        "counter": 152,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.340Z",
+        "boot": 1,
+        "tick": 90,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      },
+      {
+        "at": "2026-12-07T19:25:33.400Z",
+        "boot": 1,
+        "tick": 90,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": [
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      {
+        "at": "2026-12-07T19:25:33.400Z",
+        "boot": 1,
+        "tick": 90,
+        "op": "persistReceipt",
+        "offset": 96,
+        "verified": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.415Z",
+        "boot": 1,
+        "tick": 90,
+        "op": "stageU16Channel",
+        "offset": 0,
+        "bytes": 128,
+        "written": 128,
+        "readbackSha": "fc6fe3e2e8057d1916cfa1f4d7e72518",
+        "match": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.424Z",
+        "boot": 1,
+        "tick": 90,
+        "op": "enableMode",
+        "activationId": "act_mxdnubn4_cwytj8",
+        "kind": "mode-enable",
+        "modeId": "2",
+        "fractionBits": 2,
+        "quantum": 0.25,
+        "register": "format",
+        "requested": 2,
+        "writeAck": 2,
+        "actualReadback": 2,
+        "readbackBoot": 1,
+        "readbackTick": 90,
+        "verified": true,
+        "effective": true,
+        "note": "purpose=wide-total window=[10,55]"
+      },
+      {
+        "at": "2026-12-07T19:25:33.425Z",
+        "boot": 1,
+        "tick": 90,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubn4_9jmrdk",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 10
+      },
+      {
+        "at": "2026-12-07T19:25:33.427Z",
+        "boot": 1,
+        "tick": 90,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubn4_9jmrdk",
+        "counter": 0,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.427Z",
+        "boot": 1,
+        "tick": 105,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubn7_mj6b27",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 25
+      },
+      {
+        "at": "2026-12-07T19:25:33.429Z",
+        "boot": 1,
+        "tick": 105,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubn7_mj6b27",
+        "counter": 309,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.430Z",
+        "boot": 1,
+        "tick": 119,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubna_a5q0pz",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 39
+      },
+      {
+        "at": "2026-12-07T19:25:33.432Z",
+        "boot": 1,
+        "tick": 119,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubna_a5q0pz",
+        "counter": 29,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.433Z",
+        "boot": 1,
+        "tick": 135,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubnc_cjfk0c",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 10
+      },
+      {
+        "at": "2026-12-07T19:25:33.434Z",
+        "boot": 1,
+        "tick": 135,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubnc_cjfk0c",
+        "counter": 12,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.435Z",
+        "boot": 1,
+        "tick": 150,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubne_yun94q",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 25
+      },
+      {
+        "at": "2026-12-07T19:25:33.436Z",
+        "boot": 1,
+        "tick": 150,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubne_yun94q",
+        "counter": 359,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.436Z",
+        "boot": 1,
+        "tick": 164,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubng_26en4v",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 39
+      },
+      {
+        "at": "2026-12-07T19:25:33.438Z",
+        "boot": 1,
+        "tick": 164,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubng_26en4v",
+        "counter": 5,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.438Z",
+        "boot": 1,
+        "tick": 180,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": [
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      {
+        "at": "2026-12-07T19:25:33.447Z",
+        "boot": 1,
+        "tick": 180,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": [
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ]
+        ]
+      },
+      {
+        "at": "2026-12-07T19:25:33.447Z",
+        "boot": 1,
+        "tick": 180,
+        "op": "persistReceipt",
+        "offset": 96,
+        "verified": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.453Z",
+        "boot": 1,
+        "tick": 180,
+        "op": "stageU16Channel",
+        "offset": 0,
+        "bytes": 128,
+        "written": 128,
+        "readbackSha": "fc6fe3e2e8057d1916cfa1f4d7e72518",
+        "match": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.459Z",
+        "boot": 1,
+        "tick": 180,
+        "op": "enableMode",
+        "activationId": "act_mxdnubo3_wkje9z",
+        "kind": "mode-enable",
+        "modeId": "1",
+        "fractionBits": 6,
+        "quantum": 0.015625,
+        "register": "format",
+        "requested": 1,
+        "writeAck": 1,
+        "actualReadback": 1,
+        "readbackBoot": 1,
+        "readbackTick": 180,
+        "verified": true,
+        "effective": true,
+        "note": "purpose=fine-comparison window=[10,55]"
+      },
+      {
+        "at": "2026-12-07T19:25:33.460Z",
+        "boot": 1,
+        "tick": 180,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubo3_nrkbbm",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 10
+      },
+      {
+        "at": "2026-12-07T19:25:33.461Z",
+        "boot": 1,
+        "tick": 180,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubo3_nrkbbm",
+        "counter": 32,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.462Z",
+        "boot": 1,
+        "tick": 195,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubo6_dlc7pt",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 25
+      },
+      {
+        "at": "2026-12-07T19:25:33.463Z",
+        "boot": 1,
+        "tick": 195,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubo6_dlc7pt",
+        "counter": 2047,
+        "latches": {
+          "saturated": 1
+        },
+        "saturated": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.464Z",
+        "boot": 1,
+        "tick": 209,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubo7_b69q45",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 39
+      },
+      {
+        "at": "2026-12-07T19:25:33.465Z",
+        "boot": 1,
+        "tick": 209,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubo7_b69q45",
+        "counter": 456,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.465Z",
+        "boot": 1,
+        "tick": 225,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubo9_bh12u3",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 10
+      },
+      {
+        "at": "2026-12-07T19:25:33.468Z",
+        "boot": 1,
+        "tick": 225,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubo9_bh12u3",
+        "counter": 216,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.468Z",
+        "boot": 1,
+        "tick": 240,
+        "op": "armSlot",
+        "slotId": "slot_mxdnuboc_bl354m",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 25
+      },
+      {
+        "at": "2026-12-07T19:25:33.470Z",
+        "boot": 1,
+        "tick": 240,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnuboc_bl354m",
+        "counter": 2047,
+        "latches": {
+          "saturated": 1
+        },
+        "saturated": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.470Z",
+        "boot": 1,
+        "tick": 254,
+        "op": "armSlot",
+        "slotId": "slot_mxdnuboe_7a7b3v",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 39
+      },
+      {
+        "at": "2026-12-07T19:25:33.471Z",
+        "boot": 1,
+        "tick": 254,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnuboe_7a7b3v",
+        "counter": 152,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.471Z",
+        "boot": 1,
+        "tick": 270,
+        "op": "enableMode",
+        "activationId": "act_mxdnubof_c2tgfd",
+        "kind": "mode-enable",
+        "modeId": "2",
+        "fractionBits": 2,
+        "quantum": 0.25,
+        "register": "format",
+        "requested": 2,
+        "writeAck": 2,
+        "actualReadback": 2,
+        "readbackBoot": 1,
+        "readbackTick": 270,
+        "verified": true,
+        "effective": true,
+        "note": "purpose=wide-comparison window=[10,55]"
+      },
+      {
+        "at": "2026-12-07T19:25:33.472Z",
+        "boot": 1,
+        "tick": 270,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubof_ja6nwa",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 10
+      },
+      {
+        "at": "2026-12-07T19:25:33.473Z",
+        "boot": 1,
+        "tick": 270,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubof_ja6nwa",
+        "counter": 0,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.473Z",
+        "boot": 1,
+        "tick": 285,
+        "op": "armSlot",
+        "slotId": "slot_mxdnuboh_i06hc3",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 25
+      },
+      {
+        "at": "2026-12-07T19:25:33.474Z",
+        "boot": 1,
+        "tick": 285,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnuboh_i06hc3",
+        "counter": 309,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.474Z",
+        "boot": 1,
+        "tick": 299,
+        "op": "armSlot",
+        "slotId": "slot_mxdnuboi_297tjc",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 39
+      },
+      {
+        "at": "2026-12-07T19:25:33.475Z",
+        "boot": 1,
+        "tick": 299,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnuboi_297tjc",
+        "counter": 29,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.476Z",
+        "boot": 1,
+        "tick": 315,
+        "op": "armSlot",
+        "slotId": "slot_mxdnuboj_iagboz",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 10
+      },
+      {
+        "at": "2026-12-07T19:25:33.477Z",
+        "boot": 1,
+        "tick": 315,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnuboj_iagboz",
+        "counter": 12,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.478Z",
+        "boot": 1,
+        "tick": 330,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubol_34elt5",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 25
+      },
+      {
+        "at": "2026-12-07T19:25:33.478Z",
+        "boot": 1,
+        "tick": 330,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubol_34elt5",
+        "counter": 359,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.479Z",
+        "boot": 1,
+        "tick": 344,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubon_s3xw1r",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 39
+      },
+      {
+        "at": "2026-12-07T19:25:33.480Z",
+        "boot": 1,
+        "tick": 344,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubon_s3xw1r",
+        "counter": 5,
+        "latches": {
+          "saturated": 0
+        },
+        "saturated": false
+      },
+      {
+        "at": "2026-12-07T19:25:33.481Z",
+        "boot": 1,
+        "tick": 360,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": [
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ]
+        ]
+      }
+    ],
+    "flashReceipt": {
+      "area": "flash",
+      "offset": 96,
+      "sector": 32,
+      "page": 16,
+      "chunks": [
+        {
+          "offset": 96,
+          "bytes": 16,
+          "written": 16
+        },
+        {
+          "offset": 112,
+          "bytes": 16,
+          "written": 16
+        }
+      ],
+      "receiptHex": "4d520102a8c884b1d5735cec768ee001fffffffff93d5debcff53009a18bafa2",
+      "readbackHex": "4d520102a8c884b1d5735cec768ee001fffffffff93d5debcff53009a18bafa2",
+      "verified": true,
+      "erasedBytes": 32,
+      "wear": [
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "boot": 1,
+      "tick": 360
+    }
+  },
+  "channels": [
+    {
+      "channelId": "usage",
+      "role": "billed-usage",
+      "segments": [
+        {
+          "segmentId": "slot_mxdnubo3_nrkbbm#low",
+          "channelId": "usage",
+          "phaseId": "low",
+          "load": "代表负载：低载（承诺细分辨率）",
+          "range": [
+            10,
+            25
+          ],
+          "configId": "cfg_a8c884b1d5735cec",
+          "modeId": "1",
+          "modeFractionBits": 6,
+          "activationId": "act_mxdnubo3_wkje9z",
+          "intervalKind": "bounded",
+          "point": 0.5,
+          "interval": {
+            "lo": 0.30625,
+            "hi": 0.740625
+          },
+          "uncertainty": {
+            "quantization": {
+              "rounding": "ties-even",
+              "quantum": 0.015625,
+              "samples": 15,
+              "perSampleBoundCounts": 0.5,
+              "halfWidthPhysical": 0.1171875,
+              "exactResidualCounts": 0,
+              "exactResidualPhysical": 0
+            },
+            "timeBase": {
+              "intervalUs": [
+                80,
+                120
+              ],
+              "nominalUs": 100,
+              "kRange": [
+                0.8,
+                1.2
+              ],
+              "durationUsForSlots": [
+                1200,
+                1800
+              ],
+              "relativeTolerance": 0.2
+            }
+          },
+          "slot": {
+            "slotId": "slot_mxdnubo3_nrkbbm",
+            "seqRange": [
+              10,
+              25
+            ],
+            "samples": 15,
+            "counterEnd": 32,
+            "registerBits": null,
+            "saturated": false,
+            "overflow": false,
+            "clampCount": 0,
+            "firstClampSeq": null,
+            "firstOverflowSeq": null,
+            "overflowCount": 0,
+            "continuousCounter": null,
+            "roundedSum": 32
+          },
+          "boardBoundary": {
+            "slotId": "slot_mxdnubo3_nrkbbm",
+            "counter": 32,
+            "boot": 1,
+            "tick": 180,
+            "latches": {
+              "saturated": 0
+            },
+            "at": "2026-12-07T19:25:33.461Z",
+            "saturated": false
+          },
+          "note": "",
+          "reconcile": {
+            "counterMatch": true,
+            "latchMatch": true,
+            "lastMirror": {
+              "seq": 24,
+              "value": 32,
+              "boot": 1,
+              "tick": 180
+            }
+          }
+        },
+        {
+          "segmentId": "slot_mxdnubo6_dlc7pt#peak",
+          "channelId": "usage",
+          "phaseId": "peak",
+          "load": "大动态范围窗口：大峰（窄档饱和）",
+          "range": [
+            25,
+            39
+          ],
+          "configId": "cfg_a8c884b1d5735cec",
+          "modeId": "1",
+          "modeFractionBits": 6,
+          "activationId": "act_mxdnubo3_wkje9z",
+          "intervalKind": "lower-bound",
+          "point": 31.984375,
+          "interval": {
+            "lo": 25.587500000000002,
+            "hi": null
+          },
+          "uncertainty": {
+            "quantization": {
+              "rounding": "ties-even",
+              "quantum": 0.015625,
+              "samples": 14,
+              "perSampleBoundCounts": 0.5,
+              "halfWidthPhysical": 0.109375,
+              "exactResidualCounts": 0,
+              "exactResidualPhysical": 0
+            },
+            "timeBase": {
+              "intervalUs": [
+                80,
+                120
+              ],
+              "nominalUs": 100,
+              "kRange": [
+                0.8,
+                1.2
+              ],
+              "durationUsForSlots": [
+                1120,
+                1680
+              ],
+              "relativeTolerance": 0.2
+            }
+          },
+          "slot": {
+            "slotId": "slot_mxdnubo6_dlc7pt",
+            "seqRange": [
+              25,
+              39
+            ],
+            "samples": 14,
+            "counterEnd": 2047,
+            "registerBits": null,
+            "saturated": true,
+            "overflow": false,
+            "clampCount": 9,
+            "firstClampSeq": 30,
+            "firstOverflowSeq": null,
+            "overflowCount": 0,
+            "continuousCounter": null,
+            "roundedSum": 4920
+          },
+          "boardBoundary": {
+            "slotId": "slot_mxdnubo6_dlc7pt",
+            "counter": 2047,
+            "boot": 1,
+            "tick": 195,
+            "latches": {
+              "saturated": 1
+            },
+            "at": "2026-12-07T19:25:33.463Z",
+            "saturated": true
+          },
+          "note": "",
+          "reconcile": {
+            "counterMatch": true,
+            "latchMatch": true,
+            "lastMirror": {
+              "seq": 38,
+              "value": 2047,
+              "boot": 1,
+              "tick": 195
+            }
+          }
+        },
+        {
+          "segmentId": "slot_mxdnubo7_b69q45#medium",
+          "channelId": "usage",
+          "phaseId": "medium",
+          "load": "代表负载：中载",
+          "range": [
+            39,
+            55
+          ],
+          "configId": "cfg_a8c884b1d5735cec",
+          "modeId": "1",
+          "modeFractionBits": 6,
+          "activationId": "act_mxdnubo3_wkje9z",
+          "intervalKind": "bounded",
+          "point": 7.125,
+          "interval": {
+            "lo": 5.6000000000000005,
+            "hi": 8.7
+          },
+          "uncertainty": {
+            "quantization": {
+              "rounding": "ties-even",
+              "quantum": 0.015625,
+              "samples": 16,
+              "perSampleBoundCounts": 0.5,
+              "halfWidthPhysical": 0.125,
+              "exactResidualCounts": 0,
+              "exactResidualPhysical": 0
+            },
+            "timeBase": {
+              "intervalUs": [
+                80,
+                120
+              ],
+              "nominalUs": 100,
+              "kRange": [
+                0.8,
+                1.2
+              ],
+              "durationUsForSlots": [
+                1280,
+                1920
+              ],
+              "relativeTolerance": 0.2
+            }
+          },
+          "slot": {
+            "slotId": "slot_mxdnubo7_b69q45",
+            "seqRange": [
+              39,
+              55
+            ],
+            "samples": 16,
+            "counterEnd": 456,
+            "registerBits": null,
+            "saturated": false,
+            "overflow": false,
+            "clampCount": 0,
+            "firstClampSeq": null,
+            "firstOverflowSeq": null,
+            "overflowCount": 0,
+            "continuousCounter": null,
+            "roundedSum": 456
+          },
+          "boardBoundary": {
+            "slotId": "slot_mxdnubo7_b69q45",
+            "counter": 456,
+            "boot": 1,
+            "tick": 209,
+            "latches": {
+              "saturated": 0
+            },
+            "at": "2026-12-07T19:25:33.465Z",
+            "saturated": false
+          },
+          "note": "",
+          "reconcile": {
+            "counterMatch": true,
+            "latchMatch": true,
+            "lastMirror": {
+              "seq": 54,
+              "value": 456,
+              "boot": 1,
+              "tick": 209
+            }
+          }
+        }
+      ],
+      "total": {
+        "lo": 31.493750000000002,
+        "hi": null,
+        "kind": "lower-bound",
+        "headline": 39.609375
+      }
+    },
+    {
+      "channelId": "charge",
+      "role": "charge",
+      "segments": [
+        {
+          "segmentId": "slot_mxdnubo9_bh12u3#low",
+          "channelId": "charge",
+          "phaseId": "low",
+          "load": "代表负载：低载（承诺细分辨率）",
+          "range": [
+            10,
+            25
+          ],
+          "configId": "cfg_a8c884b1d5735cec",
+          "modeId": "1",
+          "modeFractionBits": 6,
+          "activationId": "act_mxdnubo3_wkje9z",
+          "intervalKind": "bounded",
+          "point": 3.375,
+          "interval": {
+            "lo": 2.60625,
+            "hi": 4.190625
+          },
+          "uncertainty": {
+            "quantization": {
+              "rounding": "ties-even",
+              "quantum": 0.015625,
+              "samples": 15,
+              "perSampleBoundCounts": 0.5,
+              "halfWidthPhysical": 0.1171875,
+              "exactResidualCounts": 0,
+              "exactResidualPhysical": 0
+            },
+            "timeBase": {
+              "intervalUs": [
+                80,
+                120
+              ],
+              "nominalUs": 100,
+              "kRange": [
+                0.8,
+                1.2
+              ],
+              "durationUsForSlots": [
+                1200,
+                1800
+              ],
+              "relativeTolerance": 0.2
+            }
+          },
+          "slot": {
+            "slotId": "slot_mxdnubo9_bh12u3",
+            "seqRange": [
+              10,
+              25
+            ],
+            "samples": 15,
+            "counterEnd": 216,
+            "registerBits": null,
+            "saturated": false,
+            "overflow": false,
+            "clampCount": 0,
+            "firstClampSeq": null,
+            "firstOverflowSeq": null,
+            "overflowCount": 0,
+            "continuousCounter": null,
+            "roundedSum": 216
+          },
+          "boardBoundary": {
+            "slotId": "slot_mxdnubo9_bh12u3",
+            "counter": 216,
+            "boot": 1,
+            "tick": 225,
+            "latches": {
+              "saturated": 0
+            },
+            "at": "2026-12-07T19:25:33.468Z",
+            "saturated": false
+          },
+          "note": "",
+          "reconcile": {
+            "counterMatch": true,
+            "latchMatch": true,
+            "lastMirror": {
+              "seq": 24,
+              "value": 216,
+              "boot": 1,
+              "tick": 225
+            }
+          }
+        },
+        {
+          "segmentId": "slot_mxdnuboc_bl354m#peak",
+          "channelId": "charge",
+          "phaseId": "peak",
+          "load": "大动态范围窗口：大峰（窄档饱和）",
+          "range": [
+            25,
+            39
+          ],
+          "configId": "cfg_a8c884b1d5735cec",
+          "modeId": "1",
+          "modeFractionBits": 6,
+          "activationId": "act_mxdnubo3_wkje9z",
+          "intervalKind": "lower-bound",
+          "point": 31.984375,
+          "interval": {
+            "lo": 25.587500000000002,
+            "hi": null
+          },
+          "uncertainty": {
+            "quantization": {
+              "rounding": "ties-even",
+              "quantum": 0.015625,
+              "samples": 14,
+              "perSampleBoundCounts": 0.5,
+              "halfWidthPhysical": 0.109375,
+              "exactResidualCounts": 0,
+              "exactResidualPhysical": 0
+            },
+            "timeBase": {
+              "intervalUs": [
+                80,
+                120
+              ],
+              "nominalUs": 100,
+              "kRange": [
+                0.8,
+                1.2
+              ],
+              "durationUsForSlots": [
+                1120,
+                1680
+              ],
+              "relativeTolerance": 0.2
+            }
+          },
+          "slot": {
+            "slotId": "slot_mxdnuboc_bl354m",
+            "seqRange": [
+              25,
+              39
+            ],
+            "samples": 14,
+            "counterEnd": 2047,
+            "registerBits": null,
+            "saturated": true,
+            "overflow": false,
+            "clampCount": 10,
+            "firstClampSeq": 29,
+            "firstOverflowSeq": null,
+            "overflowCount": 0,
+            "continuousCounter": null,
+            "roundedSum": 5740
+          },
+          "boardBoundary": {
+            "slotId": "slot_mxdnuboc_bl354m",
+            "counter": 2047,
+            "boot": 1,
+            "tick": 240,
+            "latches": {
+              "saturated": 1
+            },
+            "at": "2026-12-07T19:25:33.470Z",
+            "saturated": true
+          },
+          "note": "",
+          "reconcile": {
+            "counterMatch": true,
+            "latchMatch": true,
+            "lastMirror": {
+              "seq": 38,
+              "value": 2047,
+              "boot": 1,
+              "tick": 240
+            }
+          }
+        },
+        {
+          "segmentId": "slot_mxdnuboe_7a7b3v#medium",
+          "channelId": "charge",
+          "phaseId": "medium",
+          "load": "代表负载：中载",
+          "range": [
+            39,
+            55
+          ],
+          "configId": "cfg_a8c884b1d5735cec",
+          "modeId": "1",
+          "modeFractionBits": 6,
+          "activationId": "act_mxdnubo3_wkje9z",
+          "intervalKind": "bounded",
+          "point": 2.375,
+          "interval": {
+            "lo": 1.8,
+            "hi": 3
+          },
+          "uncertainty": {
+            "quantization": {
+              "rounding": "ties-even",
+              "quantum": 0.015625,
+              "samples": 16,
+              "perSampleBoundCounts": 0.5,
+              "halfWidthPhysical": 0.125,
+              "exactResidualCounts": 0,
+              "exactResidualPhysical": 0
+            },
+            "timeBase": {
+              "intervalUs": [
+                80,
+                120
+              ],
+              "nominalUs": 100,
+              "kRange": [
+                0.8,
+                1.2
+              ],
+              "durationUsForSlots": [
+                1280,
+                1920
+              ],
+              "relativeTolerance": 0.2
+            }
+          },
+          "slot": {
+            "slotId": "slot_mxdnuboe_7a7b3v",
+            "seqRange": [
+              39,
+              55
+            ],
+            "samples": 16,
+            "counterEnd": 152,
+            "registerBits": null,
+            "saturated": false,
+            "overflow": false,
+            "clampCount": 0,
+            "firstClampSeq": null,
+            "firstOverflowSeq": null,
+            "overflowCount": 0,
+            "continuousCounter": null,
+            "roundedSum": 152
+          },
+          "boardBoundary": {
+            "slotId": "slot_mxdnuboe_7a7b3v",
+            "counter": 152,
+            "boot": 1,
+            "tick": 254,
+            "latches": {
+              "saturated": 0
+            },
+            "at": "2026-12-07T19:25:33.471Z",
+            "saturated": false
+          },
+          "note": "",
+          "reconcile": {
+            "counterMatch": true,
+            "latchMatch": true,
+            "lastMirror": {
+              "seq": 54,
+              "value": 152,
+              "boot": 1,
+              "tick": 254
+            }
+          }
+        }
+      ],
+      "total": {
+        "lo": 29.993750000000002,
+        "hi": null,
+        "kind": "lower-bound",
+        "headline": 37.734375
+      }
+    }
+  ],
+  "validation": {
+    "mainModeId": "1",
+    "coreTotalInterval": {
+      "lo": 31.493750000000002,
+      "hi": null
+    },
+    "verdicts": [
+      {
+        "reference": {
+          "start": 10,
+          "end": 25,
+          "lo": 0.3,
+          "hi": 0.55,
+          "source": "contract"
+        },
+        "mainModeId": "1",
+        "coreInterval": {
+          "lo": 0.30625,
+          "hi": 0.740625
+        },
+        "referenceInterval": {
+          "lo": 0.3,
+          "hi": 0.55
+        },
+        "verdict": "overlaps",
+        "coversWhole": true,
+        "oneSided": false,
+        "usable": true,
+        "detail": "档位 1 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+        "timing": {
+          "kLo": 0.8,
+          "kHi": 1.2
+        }
+      },
+      {
+        "reference": {
+          "start": 39,
+          "end": 55,
+          "lo": 5.5,
+          "hi": 8.5,
+          "source": "contract"
+        },
+        "mainModeId": "1",
+        "coreInterval": {
+          "lo": 5.6000000000000005,
+          "hi": 8.7
+        },
+        "referenceInterval": {
+          "lo": 5.5,
+          "hi": 8.5
+        },
+        "verdict": "overlaps",
+        "coversWhole": true,
+        "oneSided": false,
+        "usable": true,
+        "detail": "档位 1 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+        "timing": {
+          "kLo": 0.8,
+          "kHi": 1.2
+        }
+      },
+      {
+        "reference": {
+          "start": 10,
+          "end": 25,
+          "lo": 0.3,
+          "hi": 0.55,
+          "source": "shift-event"
+        },
+        "mainModeId": "1",
+        "coreInterval": {
+          "lo": 0.30625,
+          "hi": 0.740625
+        },
+        "referenceInterval": {
+          "lo": 0.3,
+          "hi": 0.55
+        },
+        "verdict": "overlaps",
+        "coversWhole": true,
+        "oneSided": false,
+        "usable": true,
+        "detail": "档位 1 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+        "timing": {
+          "kLo": 0.8,
+          "kHi": 1.2
+        }
+      },
+      {
+        "reference": {
+          "start": 39,
+          "end": 55,
+          "lo": 5.5,
+          "hi": 8.5,
+          "source": "shift-event"
+        },
+        "mainModeId": "1",
+        "coreInterval": {
+          "lo": 5.6000000000000005,
+          "hi": 8.7
+        },
+        "referenceInterval": {
+          "lo": 5.5,
+          "hi": 8.5
+        },
+        "verdict": "overlaps",
+        "coversWhole": true,
+        "oneSided": false,
+        "usable": true,
+        "detail": "档位 1 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+        "timing": {
+          "kLo": 0.8,
+          "kHi": 1.2
+        }
+      }
+    ],
+    "witnessCoverage": {
+      "coveredRanges": [
+        [
+          10,
+          25
+        ],
+        [
+          39,
+          55
+        ]
+      ],
+      "unwitnessedRanges": [
+        [
+          25,
+          39
+        ]
+      ],
+      "note": "参考见证仅用于交叉校验；未被见证覆盖的区间仍由本核样点积分，报告总量不引用参考值填补"
+    },
+    "referenceUsableAsValidation": true
+  },
+  "validationsByChannel": {
+    "usage": {
+      "mainModeId": "1",
+      "coreTotalInterval": {
+        "lo": 31.493750000000002,
+        "hi": null
+      },
+      "verdicts": [
+        {
+          "reference": {
+            "start": 10,
+            "end": 25,
+            "lo": 0.3,
+            "hi": 0.55,
+            "source": "contract"
+          },
+          "mainModeId": "1",
+          "coreInterval": {
+            "lo": 0.30625,
+            "hi": 0.740625
+          },
+          "referenceInterval": {
+            "lo": 0.3,
+            "hi": 0.55
+          },
+          "verdict": "overlaps",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": true,
+          "detail": "档位 1 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        },
+        {
+          "reference": {
+            "start": 39,
+            "end": 55,
+            "lo": 5.5,
+            "hi": 8.5,
+            "source": "contract"
+          },
+          "mainModeId": "1",
+          "coreInterval": {
+            "lo": 5.6000000000000005,
+            "hi": 8.7
+          },
+          "referenceInterval": {
+            "lo": 5.5,
+            "hi": 8.5
+          },
+          "verdict": "overlaps",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": true,
+          "detail": "档位 1 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        },
+        {
+          "reference": {
+            "start": 10,
+            "end": 25,
+            "lo": 0.3,
+            "hi": 0.55,
+            "source": "shift-event"
+          },
+          "mainModeId": "1",
+          "coreInterval": {
+            "lo": 0.30625,
+            "hi": 0.740625
+          },
+          "referenceInterval": {
+            "lo": 0.3,
+            "hi": 0.55
+          },
+          "verdict": "overlaps",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": true,
+          "detail": "档位 1 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        },
+        {
+          "reference": {
+            "start": 39,
+            "end": 55,
+            "lo": 5.5,
+            "hi": 8.5,
+            "source": "shift-event"
+          },
+          "mainModeId": "1",
+          "coreInterval": {
+            "lo": 5.6000000000000005,
+            "hi": 8.7
+          },
+          "referenceInterval": {
+            "lo": 5.5,
+            "hi": 8.5
+          },
+          "verdict": "overlaps",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": true,
+          "detail": "档位 1 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        }
+      ],
+      "witnessCoverage": {
+        "coveredRanges": [
+          [
+            10,
+            25
+          ],
+          [
+            39,
+            55
+          ]
+        ],
+        "unwitnessedRanges": [
+          [
+            25,
+            39
+          ]
+        ],
+        "note": "参考见证仅用于交叉校验；未被见证覆盖的区间仍由本核样点积分，报告总量不引用参考值填补"
+      },
+      "referenceUsableAsValidation": true
+    },
+    "charge": {
+      "mainModeId": "1",
+      "coreTotalInterval": {
+        "lo": 29.993750000000002,
+        "hi": null
+      },
+      "verdicts": [
+        {
+          "reference": {
+            "start": 10,
+            "end": 25,
+            "lo": 0.3,
+            "hi": 0.55,
+            "source": "contract"
+          },
+          "mainModeId": "1",
+          "coreInterval": {
+            "lo": 2.60625,
+            "hi": 4.190625
+          },
+          "referenceInterval": {
+            "lo": 0.3,
+            "hi": 0.55
+          },
+          "verdict": "conflict",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": false,
+          "detail": "档位 1 的核积分区间与参考见证不相交，需核查配置/接线/样点顺序",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        },
+        {
+          "reference": {
+            "start": 39,
+            "end": 55,
+            "lo": 5.5,
+            "hi": 8.5,
+            "source": "contract"
+          },
+          "mainModeId": "1",
+          "coreInterval": {
+            "lo": 1.8,
+            "hi": 3
+          },
+          "referenceInterval": {
+            "lo": 5.5,
+            "hi": 8.5
+          },
+          "verdict": "conflict",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": false,
+          "detail": "档位 1 的核积分区间与参考见证不相交，需核查配置/接线/样点顺序",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        },
+        {
+          "reference": {
+            "start": 10,
+            "end": 25,
+            "lo": 0.3,
+            "hi": 0.55,
+            "source": "shift-event"
+          },
+          "mainModeId": "1",
+          "coreInterval": {
+            "lo": 2.60625,
+            "hi": 4.190625
+          },
+          "referenceInterval": {
+            "lo": 0.3,
+            "hi": 0.55
+          },
+          "verdict": "conflict",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": false,
+          "detail": "档位 1 的核积分区间与参考见证不相交，需核查配置/接线/样点顺序",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        },
+        {
+          "reference": {
+            "start": 39,
+            "end": 55,
+            "lo": 5.5,
+            "hi": 8.5,
+            "source": "shift-event"
+          },
+          "mainModeId": "1",
+          "coreInterval": {
+            "lo": 1.8,
+            "hi": 3
+          },
+          "referenceInterval": {
+            "lo": 5.5,
+            "hi": 8.5
+          },
+          "verdict": "conflict",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": false,
+          "detail": "档位 1 的核积分区间与参考见证不相交，需核查配置/接线/样点顺序",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        }
+      ],
+      "witnessCoverage": {
+        "coveredRanges": [
+          [
+            10,
+            25
+          ],
+          [
+            39,
+            55
+          ]
+        ],
+        "unwitnessedRanges": [
+          [
+            25,
+            39
+          ]
+        ],
+        "note": "参考见证仅用于交叉校验；未被见证覆盖的区间仍由本核样点积分，报告总量不引用参考值填补"
+      },
+      "referenceUsableAsValidation": false
+    }
+  },
+  "mainChannelId": "usage",
+  "degradation": {
+    "type": "fine-plus-peak-lowerbound",
+    "fineModeId": "1",
+    "wideModeId": "2",
+    "permittedBy": "contract.quality.lowerBoundPermitted",
+    "requiresBoardEnable": true,
+    "embeddedWideComparison": true
+  },
+  "continuity": {
+    "rule": "不同档位激活的原始计数不相减；各有效段以其已签档位 quantum 转为物理区间后按下界之和/上界之和相加；饱和槽以真实读回边界为单侧锚点封账，后续样点进入新 arm 接续槽",
+    "anchors": [
+      {
+        "kind": "saturation-lower-anchor",
+        "slotId": "slot_mxdnubo6_dlc7pt",
+        "activationId": "act_mxdnubo3_wkje9z",
+        "seqAtBoundary": 30,
+        "ackedThroughSeq": 38,
+        "counter": 2047,
+        "lowerPhysical": 31.984375,
+        "latch": "saturated=1（板端读后清零）",
+        "board": {
+          "counter": 2047,
+          "saturated": true,
+          "boot": 1,
+          "tick": 195,
+          "at": "2026-12-07T19:25:33.463Z"
+        },
+        "rule": "饱和槽不可继续累加；在该真实读回边界封账，后续样点进入新 arm 的接续槽，连续总量用物理区间相加，不得把饱和前后原始计数直接相减"
+      },
+      {
+        "kind": "saturation-lower-anchor",
+        "slotId": "slot_mxdnuboc_bl354m",
+        "activationId": "act_mxdnubo3_wkje9z",
+        "seqAtBoundary": 29,
+        "ackedThroughSeq": 38,
+        "counter": 2047,
+        "lowerPhysical": 31.984375,
+        "latch": "saturated=1（板端读后清零）",
+        "board": {
+          "counter": 2047,
+          "saturated": true,
+          "boot": 1,
+          "tick": 240,
+          "at": "2026-12-07T19:25:33.470Z"
+        },
+        "rule": "饱和槽不可继续累加；在该真实读回边界封账，后续样点进入新 arm 的接续槽，连续总量用物理区间相加，不得把饱和前后原始计数直接相减"
+      }
+    ],
+    "frontier": "每个槽以 ProcessingFrontier 跟踪样点提交与读回确认；切换档位前 switchBoundary() 要求全部在途样点已确认"
+  },
+  "trace": [
+    {
+      "step": "application-received",
+      "requestId": "compare",
+      "at": 60,
+      "window": [
+        10,
+        55
+      ],
+      "policy": "comparison",
+      "receivedAt": "2026-12-07T19:25:33.452Z"
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnubo3_nrkbbm",
+      "channelId": "usage",
+      "phase": "low",
+      "range": [
+        10,
+        25
+      ],
+      "modeId": "1",
+      "counter": 32,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnubo6_dlc7pt",
+      "channelId": "usage",
+      "phase": "peak",
+      "range": [
+        25,
+        39
+      ],
+      "modeId": "1",
+      "counter": 2047,
+      "saturated": true,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnubo7_b69q45",
+      "channelId": "usage",
+      "phase": "medium",
+      "range": [
+        39,
+        55
+      ],
+      "modeId": "1",
+      "counter": 456,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnubo9_bh12u3",
+      "channelId": "charge",
+      "phase": "low",
+      "range": [
+        10,
+        25
+      ],
+      "modeId": "1",
+      "counter": 216,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnuboc_bl354m",
+      "channelId": "charge",
+      "phase": "peak",
+      "range": [
+        25,
+        39
+      ],
+      "modeId": "1",
+      "counter": 2047,
+      "saturated": true,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnuboe_7a7b3v",
+      "channelId": "charge",
+      "phase": "medium",
+      "range": [
+        39,
+        55
+      ],
+      "modeId": "1",
+      "counter": 152,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnubof_ja6nwa",
+      "channelId": "usage",
+      "phase": "low",
+      "range": [
+        10,
+        25
+      ],
+      "modeId": "2",
+      "counter": 0,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnuboh_i06hc3",
+      "channelId": "usage",
+      "phase": "peak",
+      "range": [
+        25,
+        39
+      ],
+      "modeId": "2",
+      "counter": 309,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnuboi_297tjc",
+      "channelId": "usage",
+      "phase": "medium",
+      "range": [
+        39,
+        55
+      ],
+      "modeId": "2",
+      "counter": 29,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnuboj_iagboz",
+      "channelId": "charge",
+      "phase": "low",
+      "range": [
+        10,
+        25
+      ],
+      "modeId": "2",
+      "counter": 12,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnubol_34elt5",
+      "channelId": "charge",
+      "phase": "peak",
+      "range": [
+        25,
+        39
+      ],
+      "modeId": "2",
+      "counter": 359,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnubon_s3xw1r",
+      "channelId": "charge",
+      "phase": "medium",
+      "range": [
+        39,
+        55
+      ],
+      "modeId": "2",
+      "counter": 5,
+      "saturated": false,
+      "overflow": false,
+      "counterMatch": true,
+      "latchMatch": true
+    }
+  ],
+  "comparison": {
+    "runs": [
+      {
+        "label": "fine",
+        "modeId": "1",
+        "activationIds": [
+          "act_mxdnubo3_wkje9z"
+        ],
+        "anchors": [
+          {
+            "kind": "saturation-lower-anchor",
+            "slotId": "slot_mxdnubo6_dlc7pt",
+            "activationId": "act_mxdnubo3_wkje9z",
+            "seqAtBoundary": 30,
+            "ackedThroughSeq": 38,
+            "counter": 2047,
+            "lowerPhysical": 31.984375,
+            "latch": "saturated=1（板端读后清零）",
+            "board": {
+              "counter": 2047,
+              "saturated": true,
+              "boot": 1,
+              "tick": 195,
+              "at": "2026-12-07T19:25:33.463Z"
+            },
+            "rule": "饱和槽不可继续累加；在该真实读回边界封账，后续样点进入新 arm 的接续槽，连续总量用物理区间相加，不得把饱和前后原始计数直接相减"
+          },
+          {
+            "kind": "saturation-lower-anchor",
+            "slotId": "slot_mxdnuboc_bl354m",
+            "activationId": "act_mxdnubo3_wkje9z",
+            "seqAtBoundary": 29,
+            "ackedThroughSeq": 38,
+            "counter": 2047,
+            "lowerPhysical": 31.984375,
+            "latch": "saturated=1（板端读后清零）",
+            "board": {
+              "counter": 2047,
+              "saturated": true,
+              "boot": 1,
+              "tick": 240,
+              "at": "2026-12-07T19:25:33.470Z"
+            },
+            "rule": "饱和槽不可继续累加；在该真实读回边界封账，后续样点进入新 arm 的接续槽，连续总量用物理区间相加，不得把饱和前后原始计数直接相减"
+          }
+        ],
+        "channels": [
+          {
+            "channelId": "usage",
+            "role": "usage",
+            "segments": [
+              {
+                "segmentId": "slot_mxdnubo3_nrkbbm#low",
+                "channelId": "usage",
+                "phaseId": "low",
+                "load": "代表负载：低载（承诺细分辨率）",
+                "range": [
+                  10,
+                  25
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "1",
+                "modeFractionBits": 6,
+                "activationId": "act_mxdnubo3_wkje9z",
+                "intervalKind": "bounded",
+                "point": 0.5,
+                "interval": {
+                  "lo": 0.30625,
+                  "hi": 0.740625
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.015625,
+                    "samples": 15,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 0.1171875,
+                    "exactResidualCounts": 0,
+                    "exactResidualPhysical": 0
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1200,
+                      1800
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnubo3_nrkbbm",
+                  "seqRange": [
+                    10,
+                    25
+                  ],
+                  "samples": 15,
+                  "counterEnd": 32,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 32
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnubo3_nrkbbm",
+                  "counter": 32,
+                  "boot": 1,
+                  "tick": 180,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.461Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 24,
+                    "value": 32,
+                    "boot": 1,
+                    "tick": 180
+                  }
+                }
+              },
+              {
+                "segmentId": "slot_mxdnubo6_dlc7pt#peak",
+                "channelId": "usage",
+                "phaseId": "peak",
+                "load": "大动态范围窗口：大峰（窄档饱和）",
+                "range": [
+                  25,
+                  39
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "1",
+                "modeFractionBits": 6,
+                "activationId": "act_mxdnubo3_wkje9z",
+                "intervalKind": "lower-bound",
+                "point": 31.984375,
+                "interval": {
+                  "lo": 25.587500000000002,
+                  "hi": null
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.015625,
+                    "samples": 14,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 0.109375,
+                    "exactResidualCounts": 0,
+                    "exactResidualPhysical": 0
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1120,
+                      1680
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnubo6_dlc7pt",
+                  "seqRange": [
+                    25,
+                    39
+                  ],
+                  "samples": 14,
+                  "counterEnd": 2047,
+                  "registerBits": null,
+                  "saturated": true,
+                  "overflow": false,
+                  "clampCount": 9,
+                  "firstClampSeq": 30,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 4920
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnubo6_dlc7pt",
+                  "counter": 2047,
+                  "boot": 1,
+                  "tick": 195,
+                  "latches": {
+                    "saturated": 1
+                  },
+                  "at": "2026-12-07T19:25:33.463Z",
+                  "saturated": true
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 38,
+                    "value": 2047,
+                    "boot": 1,
+                    "tick": 195
+                  }
+                }
+              },
+              {
+                "segmentId": "slot_mxdnubo7_b69q45#medium",
+                "channelId": "usage",
+                "phaseId": "medium",
+                "load": "代表负载：中载",
+                "range": [
+                  39,
+                  55
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "1",
+                "modeFractionBits": 6,
+                "activationId": "act_mxdnubo3_wkje9z",
+                "intervalKind": "bounded",
+                "point": 7.125,
+                "interval": {
+                  "lo": 5.6000000000000005,
+                  "hi": 8.7
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.015625,
+                    "samples": 16,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 0.125,
+                    "exactResidualCounts": 0,
+                    "exactResidualPhysical": 0
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1280,
+                      1920
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnubo7_b69q45",
+                  "seqRange": [
+                    39,
+                    55
+                  ],
+                  "samples": 16,
+                  "counterEnd": 456,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 456
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnubo7_b69q45",
+                  "counter": 456,
+                  "boot": 1,
+                  "tick": 209,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.465Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 54,
+                    "value": 456,
+                    "boot": 1,
+                    "tick": 209
+                  }
+                }
+              }
+            ],
+            "total": {
+              "lo": 31.493750000000002,
+              "hi": null,
+              "kind": "lower-bound",
+              "headline": 39.609375
+            }
+          },
+          {
+            "channelId": "charge",
+            "role": "charge",
+            "segments": [
+              {
+                "segmentId": "slot_mxdnubo9_bh12u3#low",
+                "channelId": "charge",
+                "phaseId": "low",
+                "load": "代表负载：低载（承诺细分辨率）",
+                "range": [
+                  10,
+                  25
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "1",
+                "modeFractionBits": 6,
+                "activationId": "act_mxdnubo3_wkje9z",
+                "intervalKind": "bounded",
+                "point": 3.375,
+                "interval": {
+                  "lo": 2.60625,
+                  "hi": 4.190625
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.015625,
+                    "samples": 15,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 0.1171875,
+                    "exactResidualCounts": 0,
+                    "exactResidualPhysical": 0
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1200,
+                      1800
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnubo9_bh12u3",
+                  "seqRange": [
+                    10,
+                    25
+                  ],
+                  "samples": 15,
+                  "counterEnd": 216,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 216
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnubo9_bh12u3",
+                  "counter": 216,
+                  "boot": 1,
+                  "tick": 225,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.468Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 24,
+                    "value": 216,
+                    "boot": 1,
+                    "tick": 225
+                  }
+                }
+              },
+              {
+                "segmentId": "slot_mxdnuboc_bl354m#peak",
+                "channelId": "charge",
+                "phaseId": "peak",
+                "load": "大动态范围窗口：大峰（窄档饱和）",
+                "range": [
+                  25,
+                  39
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "1",
+                "modeFractionBits": 6,
+                "activationId": "act_mxdnubo3_wkje9z",
+                "intervalKind": "lower-bound",
+                "point": 31.984375,
+                "interval": {
+                  "lo": 25.587500000000002,
+                  "hi": null
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.015625,
+                    "samples": 14,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 0.109375,
+                    "exactResidualCounts": 0,
+                    "exactResidualPhysical": 0
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1120,
+                      1680
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnuboc_bl354m",
+                  "seqRange": [
+                    25,
+                    39
+                  ],
+                  "samples": 14,
+                  "counterEnd": 2047,
+                  "registerBits": null,
+                  "saturated": true,
+                  "overflow": false,
+                  "clampCount": 10,
+                  "firstClampSeq": 29,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 5740
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnuboc_bl354m",
+                  "counter": 2047,
+                  "boot": 1,
+                  "tick": 240,
+                  "latches": {
+                    "saturated": 1
+                  },
+                  "at": "2026-12-07T19:25:33.470Z",
+                  "saturated": true
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 38,
+                    "value": 2047,
+                    "boot": 1,
+                    "tick": 240
+                  }
+                }
+              },
+              {
+                "segmentId": "slot_mxdnuboe_7a7b3v#medium",
+                "channelId": "charge",
+                "phaseId": "medium",
+                "load": "代表负载：中载",
+                "range": [
+                  39,
+                  55
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "1",
+                "modeFractionBits": 6,
+                "activationId": "act_mxdnubo3_wkje9z",
+                "intervalKind": "bounded",
+                "point": 2.375,
+                "interval": {
+                  "lo": 1.8,
+                  "hi": 3
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.015625,
+                    "samples": 16,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 0.125,
+                    "exactResidualCounts": 0,
+                    "exactResidualPhysical": 0
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1280,
+                      1920
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnuboe_7a7b3v",
+                  "seqRange": [
+                    39,
+                    55
+                  ],
+                  "samples": 16,
+                  "counterEnd": 152,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 152
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnuboe_7a7b3v",
+                  "counter": 152,
+                  "boot": 1,
+                  "tick": 254,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.471Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 54,
+                    "value": 152,
+                    "boot": 1,
+                    "tick": 254
+                  }
+                }
+              }
+            ],
+            "total": {
+              "lo": 29.993750000000002,
+              "hi": null,
+              "kind": "lower-bound",
+              "headline": 37.734375
+            }
+          }
+        ]
+      },
+      {
+        "label": "wide",
+        "modeId": "2",
+        "activationIds": [
+          "act_mxdnubof_c2tgfd"
+        ],
+        "anchors": [],
+        "channels": [
+          {
+            "channelId": "usage",
+            "role": "usage",
+            "segments": [
+              {
+                "segmentId": "slot_mxdnubof_ja6nwa#low",
+                "channelId": "usage",
+                "phaseId": "low",
+                "load": "代表负载：低载（承诺细分辨率）",
+                "range": [
+                  10,
+                  25
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "2",
+                "modeFractionBits": 2,
+                "activationId": "act_mxdnubof_c2tgfd",
+                "intervalKind": "bounded",
+                "point": 0,
+                "interval": {
+                  "lo": -1.5,
+                  "hi": 2.25
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.25,
+                    "samples": 15,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 1.875,
+                    "exactResidualCounts": 2,
+                    "exactResidualPhysical": 0.5
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1200,
+                      1800
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnubof_ja6nwa",
+                  "seqRange": [
+                    10,
+                    25
+                  ],
+                  "samples": 15,
+                  "counterEnd": 0,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 0
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnubof_ja6nwa",
+                  "counter": 0,
+                  "boot": 1,
+                  "tick": 270,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.473Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 24,
+                    "value": 0,
+                    "boot": 1,
+                    "tick": 270
+                  }
+                }
+              },
+              {
+                "segmentId": "slot_mxdnuboh_i06hc3#peak",
+                "channelId": "usage",
+                "phaseId": "peak",
+                "load": "大动态范围窗口：大峰（窄档饱和）",
+                "range": [
+                  25,
+                  39
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "2",
+                "modeFractionBits": 2,
+                "activationId": "act_mxdnubof_c2tgfd",
+                "intervalKind": "bounded",
+                "point": 77.25,
+                "interval": {
+                  "lo": 60.400000000000006,
+                  "hi": 94.8
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.25,
+                    "samples": 14,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 1.75,
+                    "exactResidualCounts": -1.5,
+                    "exactResidualPhysical": -0.375
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1120,
+                      1680
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnuboh_i06hc3",
+                  "seqRange": [
+                    25,
+                    39
+                  ],
+                  "samples": 14,
+                  "counterEnd": 309,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 309
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnuboh_i06hc3",
+                  "counter": 309,
+                  "boot": 1,
+                  "tick": 285,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.474Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 38,
+                    "value": 309,
+                    "boot": 1,
+                    "tick": 285
+                  }
+                }
+              },
+              {
+                "segmentId": "slot_mxdnuboi_297tjc#medium",
+                "channelId": "usage",
+                "phaseId": "medium",
+                "load": "代表负载：中载",
+                "range": [
+                  39,
+                  55
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "2",
+                "modeFractionBits": 2,
+                "activationId": "act_mxdnubof_c2tgfd",
+                "intervalKind": "bounded",
+                "point": 7.25,
+                "interval": {
+                  "lo": 4.2,
+                  "hi": 11.1
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.25,
+                    "samples": 16,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 2,
+                    "exactResidualCounts": -0.5,
+                    "exactResidualPhysical": -0.125
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1280,
+                      1920
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnuboi_297tjc",
+                  "seqRange": [
+                    39,
+                    55
+                  ],
+                  "samples": 16,
+                  "counterEnd": 29,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 29
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnuboi_297tjc",
+                  "counter": 29,
+                  "boot": 1,
+                  "tick": 299,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.475Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 54,
+                    "value": 29,
+                    "boot": 1,
+                    "tick": 299
+                  }
+                }
+              }
+            ],
+            "total": {
+              "lo": 63.10000000000001,
+              "hi": 108.14999999999999,
+              "kind": "bounded",
+              "headline": 84.5
+            }
+          },
+          {
+            "channelId": "charge",
+            "role": "charge",
+            "segments": [
+              {
+                "segmentId": "slot_mxdnuboj_iagboz#low",
+                "channelId": "charge",
+                "phaseId": "low",
+                "load": "代表负载：低载（承诺细分辨率）",
+                "range": [
+                  10,
+                  25
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "2",
+                "modeFractionBits": 2,
+                "activationId": "act_mxdnubof_c2tgfd",
+                "intervalKind": "bounded",
+                "point": 3,
+                "interval": {
+                  "lo": 0.9,
+                  "hi": 5.85
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.25,
+                    "samples": 15,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 1.875,
+                    "exactResidualCounts": 1.5,
+                    "exactResidualPhysical": 0.375
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1200,
+                      1800
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnuboj_iagboz",
+                  "seqRange": [
+                    10,
+                    25
+                  ],
+                  "samples": 15,
+                  "counterEnd": 12,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 12
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnuboj_iagboz",
+                  "counter": 12,
+                  "boot": 1,
+                  "tick": 315,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.477Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 24,
+                    "value": 12,
+                    "boot": 1,
+                    "tick": 315
+                  }
+                }
+              },
+              {
+                "segmentId": "slot_mxdnubol_34elt5#peak",
+                "channelId": "charge",
+                "phaseId": "peak",
+                "load": "大动态范围窗口：大峰（窄档饱和）",
+                "range": [
+                  25,
+                  39
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "2",
+                "modeFractionBits": 2,
+                "activationId": "act_mxdnubof_c2tgfd",
+                "intervalKind": "bounded",
+                "point": 89.75,
+                "interval": {
+                  "lo": 70.4,
+                  "hi": 109.8
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.25,
+                    "samples": 14,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 1.75,
+                    "exactResidualCounts": -0.25,
+                    "exactResidualPhysical": -0.0625
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1120,
+                      1680
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnubol_34elt5",
+                  "seqRange": [
+                    25,
+                    39
+                  ],
+                  "samples": 14,
+                  "counterEnd": 359,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 359
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnubol_34elt5",
+                  "counter": 359,
+                  "boot": 1,
+                  "tick": 330,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.478Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 38,
+                    "value": 359,
+                    "boot": 1,
+                    "tick": 330
+                  }
+                }
+              },
+              {
+                "segmentId": "slot_mxdnubon_s3xw1r#medium",
+                "channelId": "charge",
+                "phaseId": "medium",
+                "load": "代表负载：中载",
+                "range": [
+                  39,
+                  55
+                ],
+                "configId": "cfg_a8c884b1d5735cec",
+                "modeId": "2",
+                "modeFractionBits": 2,
+                "activationId": "act_mxdnubof_c2tgfd",
+                "intervalKind": "bounded",
+                "point": 1.25,
+                "interval": {
+                  "lo": -0.6000000000000001,
+                  "hi": 3.9
+                },
+                "uncertainty": {
+                  "quantization": {
+                    "rounding": "ties-even",
+                    "quantum": 0.25,
+                    "samples": 16,
+                    "perSampleBoundCounts": 0.5,
+                    "halfWidthPhysical": 2,
+                    "exactResidualCounts": 4.5,
+                    "exactResidualPhysical": 1.125
+                  },
+                  "timeBase": {
+                    "intervalUs": [
+                      80,
+                      120
+                    ],
+                    "nominalUs": 100,
+                    "kRange": [
+                      0.8,
+                      1.2
+                    ],
+                    "durationUsForSlots": [
+                      1280,
+                      1920
+                    ],
+                    "relativeTolerance": 0.2
+                  }
+                },
+                "slot": {
+                  "slotId": "slot_mxdnubon_s3xw1r",
+                  "seqRange": [
+                    39,
+                    55
+                  ],
+                  "samples": 16,
+                  "counterEnd": 5,
+                  "registerBits": null,
+                  "saturated": false,
+                  "overflow": false,
+                  "clampCount": 0,
+                  "firstClampSeq": null,
+                  "firstOverflowSeq": null,
+                  "overflowCount": 0,
+                  "continuousCounter": null,
+                  "roundedSum": 5
+                },
+                "boardBoundary": {
+                  "slotId": "slot_mxdnubon_s3xw1r",
+                  "counter": 5,
+                  "boot": 1,
+                  "tick": 344,
+                  "latches": {
+                    "saturated": 0
+                  },
+                  "at": "2026-12-07T19:25:33.480Z",
+                  "saturated": false
+                },
+                "note": "",
+                "reconcile": {
+                  "counterMatch": true,
+                  "latchMatch": true,
+                  "lastMirror": {
+                    "seq": 54,
+                    "value": 5,
+                    "boot": 1,
+                    "tick": 344
+                  }
+                }
+              }
+            ],
+            "total": {
+              "lo": 70.70000000000002,
+              "hi": 119.55,
+              "kind": "bounded",
+              "headline": 94
+            }
+          }
+        ]
+      }
+    ],
+    "recommendation": "细档在大峰段饱和：整窗细档不可用，应选宽档总量或细低段+峰下界降级；宽档合计 [63.1000, 108.1500] 保住峰值",
+    "validationWide": {
+      "mainModeId": "2",
+      "coreTotalInterval": {
+        "lo": 63.10000000000001,
+        "hi": 108.14999999999999
+      },
+      "verdicts": [
+        {
+          "reference": {
+            "start": 10,
+            "end": 25,
+            "lo": 0.3,
+            "hi": 0.55,
+            "source": "contract"
+          },
+          "mainModeId": "2",
+          "coreInterval": {
+            "lo": -1.5,
+            "hi": 2.25
+          },
+          "referenceInterval": {
+            "lo": 0.3,
+            "hi": 0.55
+          },
+          "verdict": "overlaps",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": true,
+          "detail": "档位 2 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        },
+        {
+          "reference": {
+            "start": 39,
+            "end": 55,
+            "lo": 5.5,
+            "hi": 8.5,
+            "source": "contract"
+          },
+          "mainModeId": "2",
+          "coreInterval": {
+            "lo": 4.2,
+            "hi": 11.1
+          },
+          "referenceInterval": {
+            "lo": 5.5,
+            "hi": 8.5
+          },
+          "verdict": "overlaps",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": true,
+          "detail": "档位 2 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        },
+        {
+          "reference": {
+            "start": 10,
+            "end": 25,
+            "lo": 0.3,
+            "hi": 0.55,
+            "source": "shift-event"
+          },
+          "mainModeId": "2",
+          "coreInterval": {
+            "lo": -1.5,
+            "hi": 2.25
+          },
+          "referenceInterval": {
+            "lo": 0.3,
+            "hi": 0.55
+          },
+          "verdict": "overlaps",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": true,
+          "detail": "档位 2 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        },
+        {
+          "reference": {
+            "start": 39,
+            "end": 55,
+            "lo": 5.5,
+            "hi": 8.5,
+            "source": "shift-event"
+          },
+          "mainModeId": "2",
+          "coreInterval": {
+            "lo": 4.2,
+            "hi": 11.1
+          },
+          "referenceInterval": {
+            "lo": 5.5,
+            "hi": 8.5
+          },
+          "verdict": "overlaps",
+          "coversWhole": true,
+          "oneSided": false,
+          "usable": true,
+          "detail": "档位 2 与参考见证区间相交但互有超出，可作一致性旁证；量化/时基不确定度需按契约保留",
+          "timing": {
+            "kLo": 0.8,
+            "kHi": 1.2
+          }
+        }
+      ],
+      "witnessCoverage": {
+        "coveredRanges": [
+          [
+            10,
+            25
+          ],
+          [
+            39,
+            55
+          ]
+        ],
+        "unwitnessedRanges": [
+          [
+            25,
+            39
+          ]
+        ],
+        "note": "参考见证仅用于交叉校验；未被见证覆盖的区间仍由本核样点积分，报告总量不引用参考值填补"
+      },
+      "referenceUsableAsValidation": true
+    },
+    "wideSegments": [
+      {
+        "segmentId": "slot_mxdnubof_ja6nwa#low",
+        "channelId": "usage",
+        "phaseId": "low",
+        "load": "代表负载：低载（承诺细分辨率）",
+        "range": [
+          10,
+          25
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "2",
+        "modeFractionBits": 2,
+        "activationId": "act_mxdnubof_c2tgfd",
+        "intervalKind": "bounded",
+        "point": 0,
+        "interval": {
+          "lo": -1.5,
+          "hi": 2.25
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.25,
+            "samples": 15,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 1.875,
+            "exactResidualCounts": 2,
+            "exactResidualPhysical": 0.5
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1200,
+              1800
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnubof_ja6nwa",
+          "seqRange": [
+            10,
+            25
+          ],
+          "samples": 15,
+          "counterEnd": 0,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 0
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnubof_ja6nwa",
+          "counter": 0,
+          "boot": 1,
+          "tick": 270,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.473Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 24,
+            "value": 0,
+            "boot": 1,
+            "tick": 270
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnuboh_i06hc3#peak",
+        "channelId": "usage",
+        "phaseId": "peak",
+        "load": "大动态范围窗口：大峰（窄档饱和）",
+        "range": [
+          25,
+          39
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "2",
+        "modeFractionBits": 2,
+        "activationId": "act_mxdnubof_c2tgfd",
+        "intervalKind": "bounded",
+        "point": 77.25,
+        "interval": {
+          "lo": 60.400000000000006,
+          "hi": 94.8
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.25,
+            "samples": 14,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 1.75,
+            "exactResidualCounts": -1.5,
+            "exactResidualPhysical": -0.375
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1120,
+              1680
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnuboh_i06hc3",
+          "seqRange": [
+            25,
+            39
+          ],
+          "samples": 14,
+          "counterEnd": 309,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 309
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnuboh_i06hc3",
+          "counter": 309,
+          "boot": 1,
+          "tick": 285,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.474Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 38,
+            "value": 309,
+            "boot": 1,
+            "tick": 285
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnuboi_297tjc#medium",
+        "channelId": "usage",
+        "phaseId": "medium",
+        "load": "代表负载：中载",
+        "range": [
+          39,
+          55
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "2",
+        "modeFractionBits": 2,
+        "activationId": "act_mxdnubof_c2tgfd",
+        "intervalKind": "bounded",
+        "point": 7.25,
+        "interval": {
+          "lo": 4.2,
+          "hi": 11.1
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.25,
+            "samples": 16,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 2,
+            "exactResidualCounts": -0.5,
+            "exactResidualPhysical": -0.125
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1280,
+              1920
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnuboi_297tjc",
+          "seqRange": [
+            39,
+            55
+          ],
+          "samples": 16,
+          "counterEnd": 29,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 29
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnuboi_297tjc",
+          "counter": 29,
+          "boot": 1,
+          "tick": 299,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.475Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 54,
+            "value": 29,
+            "boot": 1,
+            "tick": 299
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnuboj_iagboz#low",
+        "channelId": "charge",
+        "phaseId": "low",
+        "load": "代表负载：低载（承诺细分辨率）",
+        "range": [
+          10,
+          25
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "2",
+        "modeFractionBits": 2,
+        "activationId": "act_mxdnubof_c2tgfd",
+        "intervalKind": "bounded",
+        "point": 3,
+        "interval": {
+          "lo": 0.9,
+          "hi": 5.85
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.25,
+            "samples": 15,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 1.875,
+            "exactResidualCounts": 1.5,
+            "exactResidualPhysical": 0.375
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1200,
+              1800
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnuboj_iagboz",
+          "seqRange": [
+            10,
+            25
+          ],
+          "samples": 15,
+          "counterEnd": 12,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 12
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnuboj_iagboz",
+          "counter": 12,
+          "boot": 1,
+          "tick": 315,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.477Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 24,
+            "value": 12,
+            "boot": 1,
+            "tick": 315
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnubol_34elt5#peak",
+        "channelId": "charge",
+        "phaseId": "peak",
+        "load": "大动态范围窗口：大峰（窄档饱和）",
+        "range": [
+          25,
+          39
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "2",
+        "modeFractionBits": 2,
+        "activationId": "act_mxdnubof_c2tgfd",
+        "intervalKind": "bounded",
+        "point": 89.75,
+        "interval": {
+          "lo": 70.4,
+          "hi": 109.8
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.25,
+            "samples": 14,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 1.75,
+            "exactResidualCounts": -0.25,
+            "exactResidualPhysical": -0.0625
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1120,
+              1680
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnubol_34elt5",
+          "seqRange": [
+            25,
+            39
+          ],
+          "samples": 14,
+          "counterEnd": 359,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 359
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnubol_34elt5",
+          "counter": 359,
+          "boot": 1,
+          "tick": 330,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.478Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 38,
+            "value": 359,
+            "boot": 1,
+            "tick": 330
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnubon_s3xw1r#medium",
+        "channelId": "charge",
+        "phaseId": "medium",
+        "load": "代表负载：中载",
+        "range": [
+          39,
+          55
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "2",
+        "modeFractionBits": 2,
+        "activationId": "act_mxdnubof_c2tgfd",
+        "intervalKind": "bounded",
+        "point": 1.25,
+        "interval": {
+          "lo": -0.6000000000000001,
+          "hi": 3.9
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.25,
+            "samples": 16,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 2,
+            "exactResidualCounts": 4.5,
+            "exactResidualPhysical": 1.125
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1280,
+              1920
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnubon_s3xw1r",
+          "seqRange": [
+            39,
+            55
+          ],
+          "samples": 16,
+          "counterEnd": 5,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 5
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnubon_s3xw1r",
+          "counter": 5,
+          "boot": 1,
+          "tick": 344,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.480Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 54,
+            "value": 5,
+            "boot": 1,
+            "tick": 344
+          }
+        }
+      }
+    ],
+    "fineSegments": [
+      {
+        "segmentId": "slot_mxdnubo3_nrkbbm#low",
+        "channelId": "usage",
+        "phaseId": "low",
+        "load": "代表负载：低载（承诺细分辨率）",
+        "range": [
+          10,
+          25
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "1",
+        "modeFractionBits": 6,
+        "activationId": "act_mxdnubo3_wkje9z",
+        "intervalKind": "bounded",
+        "point": 0.5,
+        "interval": {
+          "lo": 0.30625,
+          "hi": 0.740625
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.015625,
+            "samples": 15,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 0.1171875,
+            "exactResidualCounts": 0,
+            "exactResidualPhysical": 0
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1200,
+              1800
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnubo3_nrkbbm",
+          "seqRange": [
+            10,
+            25
+          ],
+          "samples": 15,
+          "counterEnd": 32,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 32
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnubo3_nrkbbm",
+          "counter": 32,
+          "boot": 1,
+          "tick": 180,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.461Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 24,
+            "value": 32,
+            "boot": 1,
+            "tick": 180
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnubo6_dlc7pt#peak",
+        "channelId": "usage",
+        "phaseId": "peak",
+        "load": "大动态范围窗口：大峰（窄档饱和）",
+        "range": [
+          25,
+          39
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "1",
+        "modeFractionBits": 6,
+        "activationId": "act_mxdnubo3_wkje9z",
+        "intervalKind": "lower-bound",
+        "point": 31.984375,
+        "interval": {
+          "lo": 25.587500000000002,
+          "hi": null
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.015625,
+            "samples": 14,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 0.109375,
+            "exactResidualCounts": 0,
+            "exactResidualPhysical": 0
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1120,
+              1680
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnubo6_dlc7pt",
+          "seqRange": [
+            25,
+            39
+          ],
+          "samples": 14,
+          "counterEnd": 2047,
+          "registerBits": null,
+          "saturated": true,
+          "overflow": false,
+          "clampCount": 9,
+          "firstClampSeq": 30,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 4920
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnubo6_dlc7pt",
+          "counter": 2047,
+          "boot": 1,
+          "tick": 195,
+          "latches": {
+            "saturated": 1
+          },
+          "at": "2026-12-07T19:25:33.463Z",
+          "saturated": true
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 38,
+            "value": 2047,
+            "boot": 1,
+            "tick": 195
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnubo7_b69q45#medium",
+        "channelId": "usage",
+        "phaseId": "medium",
+        "load": "代表负载：中载",
+        "range": [
+          39,
+          55
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "1",
+        "modeFractionBits": 6,
+        "activationId": "act_mxdnubo3_wkje9z",
+        "intervalKind": "bounded",
+        "point": 7.125,
+        "interval": {
+          "lo": 5.6000000000000005,
+          "hi": 8.7
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.015625,
+            "samples": 16,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 0.125,
+            "exactResidualCounts": 0,
+            "exactResidualPhysical": 0
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1280,
+              1920
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnubo7_b69q45",
+          "seqRange": [
+            39,
+            55
+          ],
+          "samples": 16,
+          "counterEnd": 456,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 456
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnubo7_b69q45",
+          "counter": 456,
+          "boot": 1,
+          "tick": 209,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.465Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 54,
+            "value": 456,
+            "boot": 1,
+            "tick": 209
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnubo9_bh12u3#low",
+        "channelId": "charge",
+        "phaseId": "low",
+        "load": "代表负载：低载（承诺细分辨率）",
+        "range": [
+          10,
+          25
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "1",
+        "modeFractionBits": 6,
+        "activationId": "act_mxdnubo3_wkje9z",
+        "intervalKind": "bounded",
+        "point": 3.375,
+        "interval": {
+          "lo": 2.60625,
+          "hi": 4.190625
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.015625,
+            "samples": 15,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 0.1171875,
+            "exactResidualCounts": 0,
+            "exactResidualPhysical": 0
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1200,
+              1800
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnubo9_bh12u3",
+          "seqRange": [
+            10,
+            25
+          ],
+          "samples": 15,
+          "counterEnd": 216,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 216
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnubo9_bh12u3",
+          "counter": 216,
+          "boot": 1,
+          "tick": 225,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.468Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 24,
+            "value": 216,
+            "boot": 1,
+            "tick": 225
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnuboc_bl354m#peak",
+        "channelId": "charge",
+        "phaseId": "peak",
+        "load": "大动态范围窗口：大峰（窄档饱和）",
+        "range": [
+          25,
+          39
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "1",
+        "modeFractionBits": 6,
+        "activationId": "act_mxdnubo3_wkje9z",
+        "intervalKind": "lower-bound",
+        "point": 31.984375,
+        "interval": {
+          "lo": 25.587500000000002,
+          "hi": null
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.015625,
+            "samples": 14,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 0.109375,
+            "exactResidualCounts": 0,
+            "exactResidualPhysical": 0
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1120,
+              1680
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnuboc_bl354m",
+          "seqRange": [
+            25,
+            39
+          ],
+          "samples": 14,
+          "counterEnd": 2047,
+          "registerBits": null,
+          "saturated": true,
+          "overflow": false,
+          "clampCount": 10,
+          "firstClampSeq": 29,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 5740
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnuboc_bl354m",
+          "counter": 2047,
+          "boot": 1,
+          "tick": 240,
+          "latches": {
+            "saturated": 1
+          },
+          "at": "2026-12-07T19:25:33.470Z",
+          "saturated": true
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 38,
+            "value": 2047,
+            "boot": 1,
+            "tick": 240
+          }
+        }
+      },
+      {
+        "segmentId": "slot_mxdnuboe_7a7b3v#medium",
+        "channelId": "charge",
+        "phaseId": "medium",
+        "load": "代表负载：中载",
+        "range": [
+          39,
+          55
+        ],
+        "configId": "cfg_a8c884b1d5735cec",
+        "modeId": "1",
+        "modeFractionBits": 6,
+        "activationId": "act_mxdnubo3_wkje9z",
+        "intervalKind": "bounded",
+        "point": 2.375,
+        "interval": {
+          "lo": 1.8,
+          "hi": 3
+        },
+        "uncertainty": {
+          "quantization": {
+            "rounding": "ties-even",
+            "quantum": 0.015625,
+            "samples": 16,
+            "perSampleBoundCounts": 0.5,
+            "halfWidthPhysical": 0.125,
+            "exactResidualCounts": 0,
+            "exactResidualPhysical": 0
+          },
+          "timeBase": {
+            "intervalUs": [
+              80,
+              120
+            ],
+            "nominalUs": 100,
+            "kRange": [
+              0.8,
+              1.2
+            ],
+            "durationUsForSlots": [
+              1280,
+              1920
+            ],
+            "relativeTolerance": 0.2
+          }
+        },
+        "slot": {
+          "slotId": "slot_mxdnuboe_7a7b3v",
+          "seqRange": [
+            39,
+            55
+          ],
+          "samples": 16,
+          "counterEnd": 152,
+          "registerBits": null,
+          "saturated": false,
+          "overflow": false,
+          "clampCount": 0,
+          "firstClampSeq": null,
+          "firstOverflowSeq": null,
+          "overflowCount": 0,
+          "continuousCounter": null,
+          "roundedSum": 152
+        },
+        "boardBoundary": {
+          "slotId": "slot_mxdnuboe_7a7b3v",
+          "counter": 152,
+          "boot": 1,
+          "tick": 254,
+          "latches": {
+            "saturated": 0
+          },
+          "at": "2026-12-07T19:25:33.471Z",
+          "saturated": false
+        },
+        "note": "",
+        "reconcile": {
+          "counterMatch": true,
+          "latchMatch": true,
+          "lastMirror": {
+            "seq": 54,
+            "value": 152,
+            "boot": 1,
+            "tick": 254
+          }
+        }
+      }
+    ]
+  },
+  "receiver": {
+    "accepted": true,
+    "status": "accepted-degraded",
+    "checks": [
+      {
+        "id": "schema",
+        "ok": true,
+        "detail": "meter-report/1"
+      },
+      {
+        "id": "config-config-hash",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "config-config-id",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "config-config-signature",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "config-id-link",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "interval-audit:usage",
+        "ok": true,
+        "detail": "段区间确定性相加等于频道合计"
+      },
+      {
+        "id": "interval-audit:charge",
+        "ok": true,
+        "detail": "段区间确定性相加等于频道合计"
+      },
+      {
+        "id": "enable:slot_mxdnubo3_nrkbbm#low",
+        "ok": true,
+        "detail": "档位 1 已经板端回读生效"
+      },
+      {
+        "id": "enable:slot_mxdnubo6_dlc7pt#peak",
+        "ok": true,
+        "detail": "档位 1 已经板端回读生效"
+      },
+      {
+        "id": "enable:slot_mxdnubo7_b69q45#medium",
+        "ok": true,
+        "detail": "档位 1 已经板端回读生效"
+      },
+      {
+        "id": "enable:slot_mxdnubo9_bh12u3#low",
+        "ok": true,
+        "detail": "档位 1 已经板端回读生效"
+      },
+      {
+        "id": "enable:slot_mxdnuboc_bl354m#peak",
+        "ok": true,
+        "detail": "档位 1 已经板端回读生效"
+      },
+      {
+        "id": "enable:slot_mxdnuboe_7a7b3v#medium",
+        "ok": true,
+        "detail": "档位 1 已经板端回读生效"
+      },
+      {
+        "id": "degradation-lower-gate",
+        "ok": true,
+        "detail": "细档（mode=1）低段已生效，大峰饱和下界有真实读回锁存证据且契约允许 lowerBound"
+      },
+      {
+        "id": "reference-validation",
+        "ok": true,
+        "detail": "4 条见证结论；usable=true"
+      },
+      {
+        "id": "reference-usable-claim",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "reference-conflicts",
+        "ok": true,
+        "detail": "无参考区间冲突"
+      },
+      {
+        "id": "trace",
+        "ok": true,
+        "detail": "报告 trace 13 步 + 板端链路 trace 69 步"
+      },
+      {
+        "id": "waveform-provenance",
+        "ok": true,
+        "detail": "波形来源与哈希齐全"
+      }
+    ]
+  },
+  "status": "accepted-degraded"
+}

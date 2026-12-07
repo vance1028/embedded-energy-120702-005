@@ -1,0 +1,83 @@
+{
+  "events": [
+    {
+      "at": 30,
+      "device": "kernel",
+      "fields": {
+        "format": 1,
+        "counter": 2047,
+        "saturated": 1
+      }
+    },
+    {
+      "at": 31,
+      "device": "kernel",
+      "fields": {
+        "requestedFormat": 2,
+        "actualFormat": 1
+      }
+    },
+    {
+      "at": 40,
+      "device": "ref",
+      "fields": {
+        "start": 10,
+        "end": 25,
+        "range": [
+          0.3,
+          0.55
+        ]
+      }
+    },
+    {
+      "at": 56,
+      "device": "ref",
+      "fields": {
+        "start": 39,
+        "end": 55,
+        "range": [
+          5.5,
+          8.5
+        ]
+      }
+    },
+    {
+      "at": 57,
+      "device": "kernel",
+      "fields": {
+        "format": 2,
+        "counter": 338
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "fine-lower",
+      "at": 58,
+      "window": [
+        10,
+        55
+      ],
+      "minQuantum": 0.02,
+      "acceptLower": true
+    },
+    {
+      "id": "wide-total",
+      "at": 59,
+      "window": [
+        10,
+        55
+      ],
+      "acceptCoarse": true
+    },
+    {
+      "id": "compare",
+      "at": 60,
+      "window": [
+        10,
+        55
+      ],
+      "acceptLower": true
+    }
+  ]
+}

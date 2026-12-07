@@ -1,0 +1,640 @@
+{
+  "schema": "meter-report/1",
+  "reportId": "rpt_mxdnubi1_l8pu74",
+  "kind": "board-episode-report",
+  "createdAt": "2026-12-07T19:25:33.241Z",
+  "dataDir": "/workspace/data2",
+  "application": {
+    "applicationId": "app_mxdnubi1_6inzky",
+    "requestId": "board-ram-episode",
+    "source": "bench/initial.bin RAM",
+    "window": [
+      0,
+      64
+    ]
+  },
+  "policyResolved": "board-episode",
+  "configId": "cfg_a8c884b1d5735cec",
+  "signedConfig": {
+    "schema": "signed-config/1",
+    "configId": "cfg_a8c884b1d5735cec",
+    "signedAt": "2026-12-07T19:25:33.229Z",
+    "contract": {
+      "accumulator": {
+        "bits": 12,
+        "kind": "saturating",
+        "saturating": true
+      },
+      "input": {
+        "fractionBits": 4,
+        "signed": true
+      },
+      "intervalUs": [
+        80,
+        120
+      ],
+      "modes": {
+        "1": {
+          "fractionBits": 6,
+          "max": 2047,
+          "name": "narrow-fine",
+          "quantum": 0.015625
+        },
+        "2": {
+          "fractionBits": 2,
+          "max": 2047,
+          "name": "wide-coarse",
+          "quantum": 0.25
+        }
+      },
+      "quality": {
+        "coarsePermitted": true,
+        "lowerBoundPermitted": true
+      },
+      "references": [
+        [
+          10,
+          25,
+          0.3,
+          0.55
+        ],
+        [
+          39,
+          55,
+          5.5,
+          8.5
+        ]
+      ],
+      "rounding": "ties-even",
+      "waveform": {
+        "count": 64,
+        "encoding": "u16le",
+        "offset": 0,
+        "primaryChannel": "usage",
+        "source": "ram"
+      }
+    },
+    "canonicalSha256": "a8c884b1d5735cec9106604eac19af03440b69c4d37d412224a79d3b7a2e3995",
+    "algorithm": "Ed25519",
+    "signature": "XlaR8RUHchGiXTfjbHh22fqTPfsYxqPeqCzT+r/ZWVrYsgxuGqiDTSg4DwknTHO99jGy9rDRcSPycQX8PPQvAQ==",
+    "signerPublicKey": "MCowBQYDK2VwAyEAXvsnXekmj92D+mX22lRpOrNcOW25q2hRAVN1eXItJmA="
+  },
+  "waveform": {
+    "source": "board-ram-initial-image",
+    "sha256": "6ceb9083bb68a1c3bf65bbc9c4c5dabddcf91a9bb6458b8fc9a4bb542f7dd192",
+    "channels": [
+      "ram"
+    ],
+    "sampleCount": 64,
+    "ramEvidence": {
+      "offset": 0,
+      "bytes": 128
+    }
+  },
+  "board": {
+    "endpoint": null,
+    "boot": 1,
+    "tick": 0,
+    "inspect": {
+      "id": 108,
+      "boot": 1,
+      "tick": 0,
+      "ok": true,
+      "powered": true,
+      "ram": 256,
+      "flash": 128,
+      "wear": []
+    },
+    "activations": [
+      {
+        "activationId": "act_mxdnubhs_22yq02",
+        "kind": "mode-enable",
+        "modeId": "1",
+        "fractionBits": 6,
+        "quantum": 0.015625,
+        "register": "format",
+        "requested": 1,
+        "writeAck": 1,
+        "actualReadback": 1,
+        "readbackBoot": 1,
+        "readbackTick": 0,
+        "verified": true,
+        "effective": true,
+        "note": "board RAM episode",
+        "at": "2026-12-07T19:25:33.233Z",
+        "purpose": "fine-low"
+      }
+    ],
+    "boundaries": [
+      {
+        "slotId": "slot_mxdnubht_erikji",
+        "counter": 2047,
+        "boot": 1,
+        "tick": 0,
+        "latches": {
+          "saturated": 1
+        },
+        "at": "2026-12-07T19:25:33.240Z",
+        "saturated": true
+      }
+    ],
+    "continuityAnchors": [
+      {
+        "kind": "saturation-lower-anchor",
+        "slotId": "slot_mxdnubht_erikji",
+        "activationId": "act_mxdnubhs_22yq02",
+        "seqAtBoundary": 30,
+        "ackedThroughSeq": 63,
+        "counter": 2047,
+        "lowerPhysical": 31.984375,
+        "latch": "saturated=1（板端读后清零）",
+        "board": {
+          "slotId": "slot_mxdnubht_erikji",
+          "counter": 2047,
+          "boot": 1,
+          "tick": 0,
+          "latches": {
+            "saturated": 1
+          },
+          "at": "2026-12-07T19:25:33.240Z",
+          "saturated": true
+        },
+        "rule": "饱和槽不可继续累加；在该真实读回边界封账，后续样点进入新 arm 的接续槽，连续总量用物理区间相加，不得把饱和前后原始计数直接相减"
+      }
+    ],
+    "trace": [
+      {
+        "at": "2026-12-07T19:25:33.232Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": []
+      },
+      {
+        "at": "2026-12-07T19:25:33.233Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "enableMode",
+        "activationId": "act_mxdnubhs_22yq02",
+        "kind": "mode-enable",
+        "modeId": "1",
+        "fractionBits": 6,
+        "quantum": 0.015625,
+        "register": "format",
+        "requested": 1,
+        "writeAck": 1,
+        "actualReadback": 1,
+        "readbackBoot": 1,
+        "readbackTick": 0,
+        "verified": true,
+        "effective": true,
+        "note": "board RAM episode"
+      },
+      {
+        "at": "2026-12-07T19:25:33.233Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "armSlot",
+        "slotId": "slot_mxdnubht_erikji",
+        "armed": true,
+        "counterWriteAck": 0,
+        "counterReadback": 0,
+        "windowValue": 0
+      },
+      {
+        "at": "2026-12-07T19:25:33.240Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "readBoundary",
+        "slotId": "slot_mxdnubht_erikji",
+        "counter": 2047,
+        "latches": {
+          "saturated": 1
+        },
+        "saturated": true
+      },
+      {
+        "at": "2026-12-07T19:25:33.241Z",
+        "boot": 1,
+        "tick": 0,
+        "op": "inspect",
+        "ram": 256,
+        "flash": 128,
+        "wear": []
+      }
+    ],
+    "flashReceipt": {
+      "area": "flash",
+      "offset": 96,
+      "sector": 32,
+      "page": 16,
+      "chunks": [
+        {
+          "offset": 96,
+          "bytes": 16,
+          "written": 16
+        },
+        {
+          "offset": 112,
+          "bytes": 16,
+          "written": 16
+        }
+      ],
+      "receiptHex": "4d520102a8c884b1d5735cec2c6f8601ffffffff0f09bea03557084210947540",
+      "readbackHex": "4d520102a8c884b1d5735cec2c6f8601ffffffff0f09bea03557084210947540",
+      "verified": true,
+      "erasedBytes": 32,
+      "wear": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "boot": 1,
+      "tick": 0
+    }
+  },
+  "channels": [
+    {
+      "channelId": "ram",
+      "role": "board-ram",
+      "segments": [
+        {
+          "segmentId": "slot_mxdnubht_erikji#ram-episode",
+          "channelId": "ram",
+          "phaseId": "ram-episode",
+          "load": "板载合成样本片段",
+          "range": [
+            0,
+            64
+          ],
+          "configId": "cfg_a8c884b1d5735cec",
+          "modeId": "1",
+          "modeFractionBits": 6,
+          "activationId": "act_mxdnubhs_22yq02",
+          "intervalKind": "lower-bound",
+          "point": 31.984375,
+          "interval": {
+            "lo": 25.587500000000002,
+            "hi": null
+          },
+          "uncertainty": {
+            "quantization": {
+              "rounding": "ties-even",
+              "quantum": 0.015625,
+              "samples": 64,
+              "perSampleBoundCounts": 0.5,
+              "halfWidthPhysical": 0.5,
+              "exactResidualCounts": 0,
+              "exactResidualPhysical": 0
+            },
+            "timeBase": {
+              "intervalUs": [
+                80,
+                120
+              ],
+              "nominalUs": 100,
+              "kRange": [
+                0.8,
+                1.2
+              ],
+              "durationUsForSlots": [
+                5120,
+                7680
+              ],
+              "relativeTolerance": 0.2
+            }
+          },
+          "slot": {
+            "slotId": "slot_mxdnubht_erikji",
+            "seqRange": [
+              0,
+              64
+            ],
+            "samples": 64,
+            "counterEnd": 2047,
+            "registerBits": null,
+            "saturated": true,
+            "overflow": false,
+            "clampCount": 34,
+            "firstClampSeq": 30,
+            "firstOverflowSeq": null,
+            "overflowCount": 0,
+            "continuousCounter": null,
+            "roundedSum": 5492
+          },
+          "boardBoundary": {
+            "slotId": "slot_mxdnubht_erikji",
+            "counter": 2047,
+            "boot": 1,
+            "tick": 0,
+            "latches": {
+              "saturated": 1
+            },
+            "at": "2026-12-07T19:25:33.240Z",
+            "saturated": true
+          },
+          "note": ""
+        }
+      ],
+      "total": {
+        "lo": 25.587500000000002,
+        "hi": null,
+        "kind": "lower-bound",
+        "headline": 31.984375
+      }
+    }
+  ],
+  "validation": {
+    "mainModeId": "1",
+    "coreTotalInterval": {
+      "lo": 25.587500000000002,
+      "hi": null
+    },
+    "verdicts": [
+      {
+        "reference": {
+          "start": 10,
+          "end": 25,
+          "lo": 0.3,
+          "hi": 0.55,
+          "source": "contract"
+        },
+        "mainModeId": "1",
+        "coreInterval": {
+          "lo": 25.587500000000002,
+          "hi": null
+        },
+        "referenceInterval": {
+          "lo": 0.3,
+          "hi": 0.55
+        },
+        "verdict": "one-sided",
+        "coversWhole": true,
+        "oneSided": true,
+        "usable": false,
+        "detail": "档位 1 在该窗发生饱和/溢出，核结果只有单侧界；参考带只能校验已测部分，不能充当完整主量程校验",
+        "timing": {
+          "kLo": 0.8,
+          "kHi": 1.2
+        }
+      },
+      {
+        "reference": {
+          "start": 39,
+          "end": 55,
+          "lo": 5.5,
+          "hi": 8.5,
+          "source": "contract"
+        },
+        "mainModeId": "1",
+        "coreInterval": {
+          "lo": 25.587500000000002,
+          "hi": null
+        },
+        "referenceInterval": {
+          "lo": 5.5,
+          "hi": 8.5
+        },
+        "verdict": "one-sided",
+        "coversWhole": true,
+        "oneSided": true,
+        "usable": false,
+        "detail": "档位 1 在该窗发生饱和/溢出，核结果只有单侧界；参考带只能校验已测部分，不能充当完整主量程校验",
+        "timing": {
+          "kLo": 0.8,
+          "kHi": 1.2
+        }
+      },
+      {
+        "reference": {
+          "start": 10,
+          "end": 25,
+          "lo": 0.3,
+          "hi": 0.55,
+          "source": "shift-event"
+        },
+        "mainModeId": "1",
+        "coreInterval": {
+          "lo": 25.587500000000002,
+          "hi": null
+        },
+        "referenceInterval": {
+          "lo": 0.3,
+          "hi": 0.55
+        },
+        "verdict": "one-sided",
+        "coversWhole": true,
+        "oneSided": true,
+        "usable": false,
+        "detail": "档位 1 在该窗发生饱和/溢出，核结果只有单侧界；参考带只能校验已测部分，不能充当完整主量程校验",
+        "timing": {
+          "kLo": 0.8,
+          "kHi": 1.2
+        }
+      },
+      {
+        "reference": {
+          "start": 39,
+          "end": 55,
+          "lo": 5.5,
+          "hi": 8.5,
+          "source": "shift-event"
+        },
+        "mainModeId": "1",
+        "coreInterval": {
+          "lo": 25.587500000000002,
+          "hi": null
+        },
+        "referenceInterval": {
+          "lo": 5.5,
+          "hi": 8.5
+        },
+        "verdict": "one-sided",
+        "coversWhole": true,
+        "oneSided": true,
+        "usable": false,
+        "detail": "档位 1 在该窗发生饱和/溢出，核结果只有单侧界；参考带只能校验已测部分，不能充当完整主量程校验",
+        "timing": {
+          "kLo": 0.8,
+          "kHi": 1.2
+        }
+      }
+    ],
+    "witnessCoverage": {
+      "coveredRanges": [
+        [
+          10,
+          25
+        ],
+        [
+          39,
+          55
+        ]
+      ],
+      "unwitnessedRanges": [
+        [
+          0,
+          10
+        ],
+        [
+          25,
+          39
+        ],
+        [
+          55,
+          64
+        ]
+      ],
+      "note": "参考见证仅用于交叉校验；未被见证覆盖的区间仍由本核样点积分，报告总量不引用参考值填补"
+    },
+    "referenceUsableAsValidation": false
+  },
+  "degradation": {
+    "type": "fine-plus-peak-lowerbound",
+    "fineModeId": "1",
+    "wideModeId": "2",
+    "permittedBy": "contract.quality.lowerBoundPermitted",
+    "requiresBoardEnable": true,
+    "episode": true
+  },
+  "continuity": {
+    "rule": "RAM 片段在真实读回边界封账；饱和锚点用于后续连续数重建，参考仪局部积分不参与本核合计",
+    "anchors": [
+      {
+        "kind": "saturation-lower-anchor",
+        "slotId": "slot_mxdnubht_erikji",
+        "activationId": "act_mxdnubhs_22yq02",
+        "seqAtBoundary": 30,
+        "ackedThroughSeq": 63,
+        "counter": 2047,
+        "lowerPhysical": 31.984375,
+        "latch": "saturated=1（板端读后清零）",
+        "board": {
+          "slotId": "slot_mxdnubht_erikji",
+          "counter": 2047,
+          "boot": 1,
+          "tick": 0,
+          "latches": {
+            "saturated": 1
+          },
+          "at": "2026-12-07T19:25:33.240Z",
+          "saturated": true
+        },
+        "rule": "饱和槽不可继续累加；在该真实读回边界封账，后续样点进入新 arm 的接续槽，连续总量用物理区间相加，不得把饱和前后原始计数直接相减"
+      }
+    ]
+  },
+  "trace": [
+    {
+      "step": "episode-start",
+      "requestId": "board-ram-episode",
+      "source": "board-ram-initial-image",
+      "words": 64,
+      "range": [
+        0,
+        64
+      ]
+    },
+    {
+      "step": "ram-readback",
+      "offset": 0,
+      "bytes": 128,
+      "sha256": "6ceb9083bb68a1c3bf65bbc9c4c5dabddcf91a9bb6458b8fc9a4bb542f7dd192"
+    },
+    {
+      "step": "mode-enabled",
+      "modeId": "1",
+      "actualReadback": 1,
+      "verified": true
+    },
+    {
+      "step": "slot-committed",
+      "slotId": "slot_mxdnubht_erikji",
+      "counter": 2047,
+      "saturated": true,
+      "overflow": false,
+      "firstClampSeq": 30,
+      "boot": 1,
+      "tick": 0
+    }
+  ],
+  "receiver": {
+    "accepted": true,
+    "status": "accepted-degraded",
+    "checks": [
+      {
+        "id": "schema",
+        "ok": true,
+        "detail": "meter-report/1"
+      },
+      {
+        "id": "config-config-hash",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "config-config-id",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "config-config-signature",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "config-id-link",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "interval-audit:ram",
+        "ok": true,
+        "detail": "段区间确定性相加等于频道合计"
+      },
+      {
+        "id": "enable:slot_mxdnubht_erikji#ram-episode",
+        "ok": true,
+        "detail": "档位 1 已经板端回读生效"
+      },
+      {
+        "id": "degradation-lower-gate",
+        "ok": true,
+        "detail": "细档（mode=1）低段已生效，大峰饱和下界有真实读回锁存证据且契约允许 lowerBound"
+      },
+      {
+        "id": "reference-validation",
+        "ok": true,
+        "detail": "4 条见证结论；usable=false"
+      },
+      {
+        "id": "reference-usable-claim",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "reference-conflicts",
+        "ok": true,
+        "detail": "无参考区间冲突"
+      },
+      {
+        "id": "trace",
+        "ok": true,
+        "detail": "报告 trace 4 步 + 板端链路 trace 5 步"
+      },
+      {
+        "id": "waveform-provenance",
+        "ok": true,
+        "detail": "波形来源与哈希齐全"
+      }
+    ]
+  },
+  "status": "accepted-degraded"
+}

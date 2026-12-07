@@ -1,0 +1,22 @@
+{
+  "applicationId": "app_mxdnmfwg_hwdc52",
+  "schema": "meter-application/1",
+  "requestId": "wide-total",
+  "source": "shift.json#requests",
+  "at": 59,
+  "window": [
+    10,
+    55
+  ],
+  "minQuantum": null,
+  "acceptLower": false,
+  "acceptCoarse": true,
+  "policyRequested": null,
+  "policyResolved": "coarse-total",
+  "dataDir": "/workspace/data2",
+  "basedOnReportId": null,
+  "status": "accepted",
+  "createdAt": "2026-12-07T19:19:25.696Z",
+  "reportId": "rpt_mxdnmfwr_a20oko",
+  "reportStatus": "accepted-degraded"
+}

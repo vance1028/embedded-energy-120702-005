@@ -1,0 +1,22 @@
+{
+  "applicationId": "app_mxdnme1x_wf6we4",
+  "schema": "meter-application/1",
+  "requestId": "record",
+  "source": "shift.json#requests",
+  "at": 14,
+  "window": [
+    13,
+    39
+  ],
+  "minQuantum": 0.01,
+  "acceptLower": false,
+  "acceptCoarse": false,
+  "policyRequested": null,
+  "policyResolved": "auto-fine",
+  "dataDir": "/workspace/data",
+  "basedOnReportId": null,
+  "status": "accepted",
+  "createdAt": "2026-12-07T19:19:23.301Z",
+  "reportId": "rpt_mxdnme2r_wxay23",
+  "reportStatus": "accepted"
+}
